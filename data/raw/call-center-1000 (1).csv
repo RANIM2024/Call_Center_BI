@@ -1,0 +1,1001 @@
+call_id,date,time,agent,queue,reason,wait_seconds,handle_seconds,resolved,satisfaction
+CL-300001,2024-02-11,19:18,Nicholas Sanchez,Returns,Damaged item,13,491,TRUE,3
+CL-300002,2024-07-25,14:00,Anthony Rodriguez,Returns,Return label,118,500,TRUE,4
+CL-300003,2024-12-23,10:16,Aisha Miller,Billing,Refund request,70,628,TRUE,
+CL-300004,2024-09-26,18:21,Nancy Thompson,Sales,Upgrade,72,208,TRUE,4
+CL-300005,2024-12-15,19:00,Linda Martin,Technical,Login problem,61,650,TRUE,3
+CL-300006,2024-01-29,19:49,Nancy Thompson,Billing,Plan change,160,644,TRUE,5
+CL-300007,2024-05-01,12:24,Nancy Thompson,Sales,Upgrade,1,364,FALSE,
+CL-300008,2024-04-02,15:09,Daniel Roberts,Technical,Bug report,48,417,TRUE,4
+CL-300009,2024-06-13,16:00,Nicholas Sanchez,Sales,New account,197,607,TRUE,4
+CL-300010,2024-12-21,15:43,Joseph Johnson,Technical,Login problem,100,344,TRUE,5
+CL-300011,2024-11-05,10:25,Sofia Harris,Technical,Bug report,60,319,FALSE,
+CL-300012,2024-01-04,15:24,Susan Thomas,Returns,Damaged item,206,207,TRUE,4
+CL-300013,2024-03-18,10:20,Aisha Adams,Billing,Plan change,125,399,TRUE,5
+CL-300014,2024-05-20,11:55,Sofia Harris,Technical,Bug report,43,451,TRUE,
+CL-300015,2024-08-22,09:18,Aisha Miller,Billing,Payment failed,218,454,TRUE,
+CL-300016,2024-03-04,11:19,Priya Green,Billing,Plan change,251,574,TRUE,
+CL-300017,2024-12-20,13:29,Nancy Thompson,Technical,Setup help,15,525,TRUE,4
+CL-300018,2024-09-06,08:44,Melissa Morgan,Technical,Setup help,203,353,FALSE,3
+CL-300019,2024-05-08,10:54,Priya Green,Technical,Bug report,140,451,FALSE,1
+CL-300020,2024-09-01,19:52,Eric Lewis,Technical,Bug report,158,393,TRUE,4
+CL-300021,2024-08-01,12:28,Linda Martin,Billing,Refund request,219,543,TRUE,
+CL-300022,2024-06-23,15:02,Aisha Miller,Billing,Plan change,73,321,TRUE,
+CL-300023,2024-07-24,16:33,Sarah Khan,Technical,Bug report,88,427,FALSE,2
+CL-300024,2024-06-03,17:08,Joseph Johnson,Billing,Payment failed,50,507,TRUE,
+CL-300025,2024-04-26,14:28,Eric Lewis,Billing,Plan change,155,579,TRUE,5
+CL-300026,2024-01-17,15:46,Eric Lewis,Technical,Login problem,147,497,FALSE,2
+CL-300027,2024-08-14,12:03,Susan Thomas,Technical,Setup help,251,502,TRUE,4
+CL-300028,2024-08-26,12:27,Joseph Johnson,Billing,Refund request,142,493,TRUE,3
+CL-300029,2024-09-06,08:29,Karen Campbell,Technical,Outage report,124,544,TRUE,4
+CL-300030,2024-05-23,08:32,Aisha Adams,Technical,Outage report,102,604,TRUE,
+CL-300031,2024-04-22,14:46,Eric Lewis,Technical,Bug report,135,493,FALSE,2
+CL-300032,2024-12-17,12:25,Barbara Chen,Sales,Upgrade,15,386,TRUE,4
+CL-300033,2024-03-20,18:52,Nicholas Sanchez,Billing,Payment failed,175,331,TRUE,3
+CL-300034,2024-09-26,18:49,Barbara Chen,Technical,Outage report,64,496,TRUE,5
+CL-300035,2024-07-09,12:11,Sarah Khan,Billing,Plan change,229,294,TRUE,
+CL-300036,2024-01-04,16:58,Emily Ramirez,Returns,Return label,140,138,TRUE,4
+CL-300037,2024-04-23,15:53,Sarah Khan,Billing,Invoice question,198,136,TRUE,
+CL-300038,2024-12-04,10:05,Barbara Chen,Billing,Refund request,8,178,TRUE,3
+CL-300039,2024-10-04,19:24,Anthony Rodriguez,Sales,Pricing question,130,264,TRUE,5
+CL-300040,2024-02-05,16:25,Emily Ramirez,Technical,Login problem,107,404,TRUE,
+CL-300041,2024-10-23,14:14,Anthony Rodriguez,Returns,Damaged item,125,242,TRUE,5
+CL-300042,2024-08-08,18:40,Melissa Morgan,Sales,Pricing question,1,381,TRUE,
+CL-300043,2024-08-24,11:07,Charles Bell,Technical,Outage report,28,426,TRUE,
+CL-300044,2024-01-01,17:00,Anthony Rodriguez,Technical,Setup help,99,580,TRUE,5
+CL-300045,2024-01-22,12:42,Barbara Chen,Sales,Pricing question,105,200,TRUE,
+CL-300046,2024-06-21,10:30,Aisha Adams,Technical,Login problem,108,381,FALSE,4
+CL-300047,2024-07-02,16:22,Karen Campbell,Returns,Exchange,73,326,FALSE,
+CL-300048,2024-09-11,11:19,Sofia Harris,Technical,Bug report,158,620,TRUE,5
+CL-300049,2024-09-24,19:55,Priya Rodriguez,Billing,Payment failed,230,348,TRUE,
+CL-300050,2024-01-18,19:49,Mary Baker,Billing,Refund request,75,381,TRUE,5
+CL-300051,2024-12-03,14:22,Eric Lewis,Billing,Invoice question,198,375,TRUE,5
+CL-300052,2024-03-06,14:53,Daniel Roberts,Technical,Bug report,58,381,TRUE,4
+CL-300053,2024-04-05,18:19,Priya Green,Sales,New account,101,494,TRUE,4
+CL-300054,2024-01-14,09:38,Nicholas Sanchez,Technical,Bug report,13,533,TRUE,5
+CL-300055,2024-05-18,19:43,Joseph Johnson,Billing,Refund request,128,410,TRUE,2
+CL-300056,2024-06-04,09:41,Linda Clark,Billing,Refund request,99,305,TRUE,
+CL-300057,2024-08-15,19:36,Susan Thomas,Sales,Upgrade,80,281,TRUE,4
+CL-300058,2024-09-14,08:34,Linda Martin,Returns,Damaged item,163,187,TRUE,4
+CL-300059,2024-08-04,16:06,Aisha Miller,Sales,New account,46,176,FALSE,2
+CL-300060,2024-04-29,16:51,Linda Martin,Technical,Outage report,143,439,FALSE,2
+CL-300061,2024-08-16,09:44,Emily Ramirez,Technical,Setup help,127,498,FALSE,3
+CL-300062,2024-09-30,19:03,Emily Ramirez,Technical,Bug report,52,482,TRUE,5
+CL-300063,2024-11-20,09:16,Karen Campbell,Technical,Setup help,73,540,TRUE,5
+CL-300064,2024-09-14,15:41,Aisha Adams,Technical,Setup help,79,416,TRUE,5
+CL-300065,2024-03-06,12:12,Jessica Smith,Technical,Setup help,3,521,FALSE,3
+CL-300066,2024-04-21,10:31,Priya Green,Returns,Damaged item,85,242,TRUE,
+CL-300067,2024-06-09,09:27,Daniel Roberts,Billing,Invoice question,112,323,TRUE,
+CL-300068,2024-06-09,09:04,Charles Bell,Billing,Plan change,138,479,TRUE,5
+CL-300069,2024-02-05,15:58,David Davis,Billing,Payment failed,42,512,TRUE,2
+CL-300070,2024-11-29,09:47,Robert Campbell,Sales,New account,114,462,TRUE,4
+CL-300071,2024-06-17,14:45,Aisha Adams,Sales,New account,163,197,TRUE,3
+CL-300072,2024-01-03,15:06,Sarah Khan,Billing,Invoice question,74,301,TRUE,
+CL-300073,2024-10-24,15:52,Priya Green,Technical,Login problem,217,402,FALSE,
+CL-300074,2024-01-15,10:19,Nicholas Sanchez,Technical,Setup help,220,631,TRUE,
+CL-300075,2024-08-28,17:56,Melissa Morgan,Technical,Outage report,72,595,TRUE,
+CL-300076,2024-12-19,18:21,Aisha Miller,Billing,Plan change,81,105,TRUE,5
+CL-300077,2024-11-17,19:32,Aisha Miller,Returns,Damaged item,53,250,TRUE,
+CL-300078,2024-09-02,14:07,Emily Ramirez,Sales,Upgrade,122,503,FALSE,
+CL-300079,2024-02-12,10:48,Robert Campbell,Billing,Payment failed,6,442,TRUE,
+CL-300080,2024-08-20,19:25,Mary Baker,Returns,Exchange,37,271,TRUE,4
+CL-300081,2024-05-22,15:06,Melissa Morgan,Technical,Bug report,32,164,FALSE,3
+CL-300082,2024-07-16,19:57,Aisha Miller,Returns,Damaged item,83,409,TRUE,4
+CL-300083,2024-02-12,17:05,Daniel Roberts,Billing,Refund request,67,429,TRUE,
+CL-300084,2024-06-08,10:32,Priya Rodriguez,Technical,Setup help,183,588,TRUE,4
+CL-300085,2024-10-16,16:13,Karen Campbell,Billing,Plan change,188,440,FALSE,
+CL-300086,2024-05-02,17:05,Jessica Smith,Billing,Payment failed,12,240,TRUE,4
+CL-300087,2024-03-10,13:05,Aisha Adams,Technical,Bug report,250,553,TRUE,
+CL-300088,2024-04-01,09:44,Melissa Morgan,Sales,Upgrade,115,285,TRUE,
+CL-300089,2024-08-21,08:09,Charles Bell,Sales,Pricing question,53,419,TRUE,
+CL-300090,2024-03-17,11:26,David Davis,Technical,Outage report,40,569,FALSE,4
+CL-300091,2024-08-30,08:38,Sarah Khan,Sales,Pricing question,88,431,TRUE,
+CL-300092,2024-08-15,13:34,Linda Clark,Technical,Outage report,92,517,TRUE,5
+CL-300093,2024-06-10,08:54,Karen Campbell,Technical,Login problem,159,577,TRUE,
+CL-300094,2024-08-12,09:33,Linda Clark,Technical,Login problem,32,315,FALSE,3
+CL-300095,2024-05-08,18:29,Linda Clark,Billing,Payment failed,52,375,TRUE,
+CL-300096,2024-02-08,12:58,Jessica Smith,Returns,Exchange,32,295,TRUE,
+CL-300097,2024-01-27,13:40,Aisha Miller,Returns,Return label,147,524,TRUE,5
+CL-300098,2024-02-26,17:27,Karen Campbell,Returns,Exchange,161,319,TRUE,
+CL-300099,2024-06-15,18:54,Nicholas Sanchez,Technical,Setup help,68,523,TRUE,
+CL-300100,2024-10-21,09:57,Priya Rodriguez,Technical,Login problem,165,628,TRUE,4
+CL-300101,2024-12-27,12:37,Linda Clark,Technical,Setup help,134,660,TRUE,5
+CL-300102,2024-10-18,09:42,Barbara Chen,Technical,Outage report,110,576,TRUE,4
+CL-300103,2024-03-29,14:55,Priya Green,Billing,Refund request,44,300,TRUE,4
+CL-300104,2024-12-31,15:00,Barbara Chen,Sales,Pricing question,76,60,TRUE,4
+CL-300105,2024-01-05,13:58,Eric Lewis,Returns,Return label,203,318,TRUE,
+CL-300106,2024-07-09,18:22,Barbara Chen,Technical,Setup help,281,606,TRUE,4
+CL-300107,2024-05-02,16:38,Aisha Miller,Technical,Setup help,109,159,FALSE,2
+CL-300108,2024-05-18,08:37,Sarah Khan,Returns,Exchange,203,525,TRUE,4
+CL-300109,2024-05-27,08:22,Nancy Thompson,Sales,New account,43,311,TRUE,
+CL-300110,2024-04-07,08:03,Melissa Morgan,Sales,New account,5,318,TRUE,4
+CL-300111,2024-07-04,08:37,Emily Ramirez,Returns,Damaged item,140,644,TRUE,
+CL-300112,2024-10-18,16:33,Aisha Adams,Technical,Bug report,73,448,FALSE,3
+CL-300113,2024-03-07,16:39,Robert Campbell,Returns,Damaged item,126,196,TRUE,3
+CL-300114,2024-07-21,18:25,Aisha Adams,Sales,Upgrade,133,417,TRUE,
+CL-300115,2024-04-18,19:58,Emily Ramirez,Technical,Setup help,137,455,TRUE,
+CL-300116,2024-12-12,11:12,Charles Bell,Sales,Upgrade,17,518,TRUE,
+CL-300117,2024-09-13,15:02,Karen Campbell,Technical,Login problem,293,604,TRUE,4
+CL-300118,2024-06-16,16:58,Robert Campbell,Technical,Bug report,116,662,TRUE,4
+CL-300119,2024-04-14,15:38,Joseph Johnson,Technical,Bug report,49,616,FALSE,4
+CL-300120,2024-01-01,08:20,Sofia Harris,Returns,Return label,241,349,TRUE,
+CL-300121,2024-07-05,08:30,Susan Thomas,Technical,Outage report,103,431,TRUE,
+CL-300122,2024-12-10,15:35,Aisha Adams,Billing,Plan change,76,341,TRUE,
+CL-300123,2024-03-12,19:32,Aisha Miller,Sales,Pricing question,174,398,TRUE,
+CL-300124,2024-09-12,12:30,Susan Thomas,Sales,New account,77,302,TRUE,4
+CL-300125,2024-05-09,14:47,Linda Clark,Sales,Pricing question,67,564,TRUE,
+CL-300126,2024-11-27,11:51,Melissa Morgan,Returns,Exchange,62,85,TRUE,5
+CL-300127,2024-08-21,15:15,Melissa Morgan,Sales,New account,93,535,TRUE,5
+CL-300128,2024-07-20,14:55,Anthony Rodriguez,Billing,Invoice question,28,124,FALSE,1
+CL-300129,2024-06-26,18:08,Melissa Morgan,Technical,Login problem,142,550,TRUE,3
+CL-300130,2024-10-11,15:55,Barbara Chen,Returns,Damaged item,40,521,FALSE,
+CL-300131,2024-05-01,13:27,Karen Campbell,Technical,Login problem,204,560,TRUE,
+CL-300132,2024-11-12,18:40,Joseph Johnson,Technical,Setup help,107,402,FALSE,
+CL-300133,2024-03-26,11:47,Linda Clark,Technical,Outage report,212,436,FALSE,3
+CL-300134,2024-02-12,08:31,Daniel Roberts,Returns,Exchange,67,394,TRUE,5
+CL-300135,2024-04-16,17:36,Charles Bell,Technical,Bug report,139,593,TRUE,
+CL-300136,2024-11-19,16:41,Anthony Rodriguez,Billing,Refund request,218,288,TRUE,5
+CL-300137,2024-01-16,14:10,Nicholas Sanchez,Technical,Login problem,48,657,TRUE,4
+CL-300138,2024-02-03,09:54,Joseph Johnson,Technical,Login problem,96,356,FALSE,3
+CL-300139,2024-08-21,12:23,Daniel Roberts,Billing,Refund request,124,60,FALSE,
+CL-300140,2024-08-16,09:14,Eric Lewis,Billing,Payment failed,35,501,TRUE,
+CL-300141,2024-08-25,16:38,Linda Clark,Billing,Payment failed,16,417,TRUE,5
+CL-300142,2024-07-08,13:25,Karen Campbell,Technical,Login problem,157,382,TRUE,5
+CL-300143,2024-04-29,08:00,Nancy Thompson,Billing,Refund request,195,336,FALSE,
+CL-300144,2024-10-23,11:24,Melissa Morgan,Technical,Setup help,101,535,TRUE,
+CL-300145,2024-04-17,11:06,Aisha Miller,Billing,Plan change,142,399,TRUE,2
+CL-300146,2024-02-05,08:47,Aisha Adams,Billing,Plan change,111,314,TRUE,
+CL-300147,2024-08-17,09:28,Priya Green,Billing,Invoice question,102,305,TRUE,3
+CL-300148,2024-01-03,12:46,Karen Campbell,Returns,Return label,16,405,FALSE,
+CL-300149,2024-10-11,09:42,Jessica Smith,Billing,Plan change,14,387,TRUE,2
+CL-300150,2024-07-20,08:46,Linda Clark,Sales,Pricing question,197,196,TRUE,4
+CL-300151,2024-11-20,10:25,Karen Campbell,Technical,Bug report,116,445,TRUE,4
+CL-300152,2024-08-13,16:54,Aisha Miller,Technical,Setup help,303,823,TRUE,5
+CL-300153,2024-06-16,11:46,Joseph Johnson,Returns,Exchange,172,340,TRUE,3
+CL-300154,2024-11-01,08:58,Robert Campbell,Sales,Pricing question,6,280,TRUE,4
+CL-300155,2024-04-09,10:28,Sarah Khan,Sales,New account,120,236,FALSE,2
+CL-300156,2024-02-04,11:13,Melissa Morgan,Technical,Bug report,96,731,TRUE,
+CL-300157,2024-01-19,14:22,Melissa Morgan,Returns,Return label,60,193,TRUE,
+CL-300158,2024-12-26,12:52,Barbara Chen,Sales,Pricing question,189,430,TRUE,
+CL-300159,2024-05-29,16:07,Joseph Johnson,Billing,Invoice question,54,152,FALSE,
+CL-300160,2024-01-09,14:19,Melissa Morgan,Billing,Payment failed,137,598,TRUE,4
+CL-300161,2024-07-09,10:34,Joseph Johnson,Returns,Return label,206,360,FALSE,1
+CL-300162,2024-07-30,12:27,Charles Bell,Billing,Invoice question,103,60,FALSE,3
+CL-300163,2024-10-20,10:02,Karen Campbell,Billing,Payment failed,2,406,TRUE,
+CL-300164,2024-09-04,08:39,David Davis,Returns,Return label,256,163,TRUE,
+CL-300165,2024-12-05,14:38,Eric Lewis,Billing,Refund request,66,309,TRUE,5
+CL-300166,2024-04-07,13:45,Linda Clark,Technical,Outage report,7,359,FALSE,
+CL-300167,2024-12-03,19:29,Anthony Rodriguez,Technical,Login problem,174,484,FALSE,2
+CL-300168,2024-06-07,17:29,Emily Ramirez,Billing,Plan change,208,327,TRUE,
+CL-300169,2024-04-19,17:47,Daniel Roberts,Billing,Refund request,66,134,TRUE,4
+CL-300170,2024-10-24,15:04,Emily Ramirez,Returns,Return label,129,162,FALSE,1
+CL-300171,2024-08-10,09:27,Mary Baker,Technical,Login problem,152,674,TRUE,4
+CL-300172,2024-07-31,11:40,Robert Campbell,Sales,New account,13,524,FALSE,
+CL-300173,2024-02-02,17:46,Priya Rodriguez,Sales,Upgrade,152,438,TRUE,
+CL-300174,2024-08-09,08:06,Sofia Harris,Billing,Plan change,119,337,TRUE,4
+CL-300175,2024-09-04,10:58,Jessica Smith,Returns,Return label,34,533,TRUE,4
+CL-300176,2024-05-07,13:35,Linda Martin,Sales,New account,26,666,TRUE,
+CL-300177,2024-11-21,17:28,Daniel Roberts,Billing,Invoice question,148,199,TRUE,4
+CL-300178,2024-08-22,19:25,Anthony Rodriguez,Returns,Exchange,107,543,TRUE,4
+CL-300179,2024-12-22,11:47,Linda Martin,Technical,Bug report,156,473,FALSE,
+CL-300180,2024-05-20,10:07,Barbara Chen,Technical,Setup help,94,325,TRUE,
+CL-300181,2024-03-10,10:04,Jessica Smith,Technical,Login problem,96,347,TRUE,5
+CL-300182,2024-08-10,19:26,Emily Ramirez,Technical,Login problem,152,541,FALSE,3
+CL-300183,2024-05-10,12:25,Susan Thomas,Sales,Pricing question,259,466,TRUE,2
+CL-300184,2024-12-27,10:32,Daniel Roberts,Returns,Damaged item,119,340,TRUE,4
+CL-300185,2024-10-10,18:11,Sarah Khan,Billing,Refund request,123,456,TRUE,4
+CL-300186,2024-10-20,11:19,Susan Thomas,Technical,Setup help,55,428,TRUE,
+CL-300187,2024-10-10,11:07,Jessica Smith,Technical,Setup help,247,331,TRUE,2
+CL-300188,2024-09-06,09:56,Melissa Morgan,Billing,Payment failed,159,232,TRUE,4
+CL-300189,2024-04-09,18:18,Daniel Roberts,Returns,Damaged item,108,397,FALSE,2
+CL-300190,2024-04-23,17:39,Aisha Miller,Billing,Plan change,96,295,TRUE,5
+CL-300191,2024-03-05,10:50,Priya Green,Returns,Exchange,168,425,TRUE,2
+CL-300192,2024-11-04,11:51,Sarah Khan,Technical,Setup help,84,739,FALSE,3
+CL-300193,2024-08-22,15:09,Aisha Miller,Billing,Payment failed,147,529,TRUE,
+CL-300194,2024-07-16,12:48,Mary Baker,Sales,New account,216,60,TRUE,
+CL-300195,2024-11-20,09:46,Anthony Rodriguez,Billing,Invoice question,92,303,TRUE,5
+CL-300196,2024-08-23,18:27,Aisha Adams,Sales,Pricing question,209,139,FALSE,1
+CL-300197,2024-03-17,11:38,Eric Lewis,Returns,Return label,26,330,TRUE,
+CL-300198,2024-06-25,16:44,Barbara Chen,Billing,Refund request,134,103,TRUE,5
+CL-300199,2024-11-11,11:37,David Davis,Returns,Return label,27,463,TRUE,
+CL-300200,2024-12-07,17:50,Barbara Chen,Sales,Pricing question,118,202,TRUE,
+CL-300201,2024-02-16,15:46,Eric Lewis,Billing,Invoice question,110,244,TRUE,
+CL-300202,2024-04-12,17:19,Nancy Thompson,Returns,Return label,78,642,TRUE,5
+CL-300203,2024-09-23,12:17,Joseph Johnson,Returns,Return label,195,230,TRUE,5
+CL-300204,2024-02-10,11:33,Linda Martin,Returns,Exchange,176,379,TRUE,3
+CL-300205,2024-02-14,09:30,David Davis,Technical,Bug report,102,596,FALSE,2
+CL-300206,2024-04-17,08:26,Robert Campbell,Sales,Upgrade,161,495,TRUE,4
+CL-300207,2024-08-19,15:18,Linda Clark,Sales,Pricing question,108,276,TRUE,5
+CL-300208,2024-08-15,09:21,Jessica Smith,Technical,Setup help,105,593,FALSE,1
+CL-300209,2024-09-21,14:45,Aisha Adams,Billing,Invoice question,29,196,TRUE,4
+CL-300210,2024-10-30,16:17,Nicholas Sanchez,Billing,Refund request,156,407,TRUE,5
+CL-300211,2024-08-13,13:45,Mary Baker,Technical,Outage report,68,427,TRUE,5
+CL-300212,2024-03-05,17:32,Linda Martin,Sales,Upgrade,132,551,TRUE,4
+CL-300213,2024-10-12,09:26,Daniel Roberts,Technical,Bug report,42,447,TRUE,5
+CL-300214,2024-08-20,18:06,Jessica Smith,Technical,Outage report,239,634,FALSE,
+CL-300215,2024-04-17,15:07,Jessica Smith,Technical,Bug report,193,813,TRUE,4
+CL-300216,2024-02-05,15:28,Linda Martin,Technical,Bug report,114,649,FALSE,
+CL-300217,2024-12-19,09:31,Jessica Smith,Technical,Setup help,42,539,TRUE,3
+CL-300218,2024-07-17,09:38,Melissa Morgan,Billing,Invoice question,117,453,TRUE,4
+CL-300219,2024-05-19,10:22,Jessica Smith,Technical,Login problem,162,607,FALSE,
+CL-300220,2024-04-21,18:15,Susan Thomas,Billing,Refund request,18,488,TRUE,4
+CL-300221,2024-05-31,11:23,David Davis,Billing,Refund request,48,476,TRUE,5
+CL-300222,2024-01-06,18:27,Jessica Smith,Technical,Bug report,34,542,TRUE,
+CL-300223,2024-09-07,15:46,Nicholas Sanchez,Returns,Return label,134,424,TRUE,3
+CL-300224,2024-02-18,16:56,Priya Rodriguez,Billing,Invoice question,61,426,TRUE,4
+CL-300225,2024-12-20,09:25,Joseph Johnson,Billing,Plan change,170,60,TRUE,4
+CL-300226,2024-06-25,14:41,Daniel Roberts,Billing,Refund request,59,563,TRUE,5
+CL-300227,2024-04-23,15:34,Sofia Harris,Billing,Invoice question,159,415,TRUE,3
+CL-300228,2024-09-18,14:50,Joseph Johnson,Returns,Exchange,69,392,TRUE,
+CL-300229,2024-07-24,13:23,Eric Lewis,Technical,Setup help,63,690,TRUE,4
+CL-300230,2024-04-14,11:45,Sofia Harris,Billing,Invoice question,69,311,TRUE,4
+CL-300231,2024-11-30,18:35,Eric Lewis,Billing,Refund request,171,563,TRUE,
+CL-300232,2024-07-15,18:58,Priya Green,Returns,Damaged item,101,650,FALSE,
+CL-300233,2024-09-23,08:58,Jessica Smith,Billing,Invoice question,132,442,TRUE,5
+CL-300234,2024-05-30,19:51,Linda Clark,Sales,Pricing question,20,340,FALSE,4
+CL-300235,2024-01-02,14:50,Mary Baker,Billing,Invoice question,176,296,TRUE,
+CL-300236,2024-03-30,18:40,Nancy Thompson,Billing,Plan change,77,383,FALSE,4
+CL-300237,2024-03-23,15:05,Eric Lewis,Technical,Outage report,105,496,FALSE,3
+CL-300238,2024-08-26,18:04,Aisha Adams,Billing,Plan change,197,521,TRUE,4
+CL-300239,2024-08-20,15:50,Karen Campbell,Returns,Exchange,2,391,TRUE,
+CL-300240,2024-05-03,19:29,Robert Campbell,Sales,Pricing question,151,412,FALSE,3
+CL-300241,2024-10-01,18:21,Linda Clark,Technical,Login problem,68,602,TRUE,4
+CL-300242,2024-10-21,08:28,Mary Baker,Billing,Refund request,68,242,TRUE,
+CL-300243,2024-03-24,14:06,Aisha Adams,Billing,Plan change,130,364,TRUE,
+CL-300244,2024-11-10,15:18,David Davis,Returns,Exchange,111,216,TRUE,5
+CL-300245,2024-12-18,17:06,Sofia Harris,Billing,Payment failed,48,240,FALSE,1
+CL-300246,2024-02-27,14:26,Anthony Rodriguez,Technical,Login problem,107,312,TRUE,3
+CL-300247,2024-08-24,13:53,Priya Green,Technical,Outage report,149,329,FALSE,4
+CL-300248,2024-04-10,14:58,Karen Campbell,Returns,Exchange,128,292,TRUE,4
+CL-300249,2024-01-15,13:34,Linda Clark,Technical,Setup help,231,527,TRUE,4
+CL-300250,2024-07-20,12:39,Jessica Smith,Billing,Payment failed,120,600,TRUE,4
+CL-300251,2024-12-06,17:35,Anthony Rodriguez,Billing,Invoice question,74,584,FALSE,
+CL-300252,2024-02-26,13:27,Melissa Morgan,Billing,Payment failed,4,119,FALSE,3
+CL-300253,2024-09-29,14:17,Robert Campbell,Billing,Plan change,261,419,TRUE,3
+CL-300254,2024-11-09,08:43,Linda Martin,Technical,Setup help,163,542,FALSE,4
+CL-300255,2024-11-11,19:39,Linda Martin,Billing,Plan change,124,308,TRUE,4
+CL-300256,2024-09-07,08:32,Joseph Johnson,Billing,Refund request,1,237,TRUE,4
+CL-300257,2024-01-20,18:55,Jessica Smith,Returns,Exchange,120,512,TRUE,4
+CL-300258,2024-03-06,11:54,Susan Thomas,Technical,Login problem,94,588,FALSE,2
+CL-300259,2024-12-02,19:14,Charles Bell,Billing,Refund request,99,295,TRUE,4
+CL-300260,2024-06-10,11:16,David Davis,Returns,Return label,21,375,TRUE,3
+CL-300261,2024-07-26,16:50,Emily Ramirez,Technical,Login problem,60,474,TRUE,
+CL-300262,2024-01-18,16:20,Priya Green,Billing,Payment failed,87,538,TRUE,5
+CL-300263,2024-06-06,09:21,Mary Baker,Technical,Setup help,135,675,TRUE,
+CL-300264,2024-07-06,19:35,Linda Martin,Technical,Login problem,137,442,FALSE,
+CL-300265,2024-02-15,16:05,Daniel Roberts,Technical,Setup help,50,418,TRUE,
+CL-300266,2024-02-17,12:07,Nicholas Sanchez,Returns,Exchange,82,393,TRUE,
+CL-300267,2024-11-30,17:47,Robert Campbell,Technical,Outage report,44,444,FALSE,3
+CL-300268,2024-05-24,12:43,David Davis,Billing,Plan change,107,308,TRUE,5
+CL-300269,2024-04-05,18:38,Joseph Johnson,Technical,Outage report,171,612,TRUE,4
+CL-300270,2024-07-15,19:59,Nancy Thompson,Sales,Upgrade,108,418,TRUE,
+CL-300271,2024-07-21,15:35,Joseph Johnson,Returns,Damaged item,93,305,TRUE,
+CL-300272,2024-09-23,17:54,Linda Martin,Returns,Return label,149,68,TRUE,5
+CL-300273,2024-03-15,14:57,Priya Rodriguez,Billing,Payment failed,50,447,TRUE,
+CL-300274,2024-11-17,08:18,Sarah Khan,Technical,Bug report,100,520,TRUE,2
+CL-300275,2024-08-02,10:58,Joseph Johnson,Technical,Bug report,22,452,FALSE,3
+CL-300276,2024-10-07,17:18,Daniel Roberts,Technical,Bug report,129,412,TRUE,
+CL-300277,2024-04-30,13:22,Susan Thomas,Billing,Payment failed,184,604,TRUE,
+CL-300278,2024-04-23,14:26,Linda Martin,Technical,Login problem,204,269,TRUE,4
+CL-300279,2024-04-14,08:30,Nancy Thompson,Billing,Payment failed,114,313,TRUE,
+CL-300280,2024-01-01,10:06,Joseph Johnson,Technical,Setup help,54,663,TRUE,5
+CL-300281,2024-07-20,15:07,Joseph Johnson,Billing,Plan change,189,186,TRUE,4
+CL-300282,2024-07-17,17:05,Karen Campbell,Technical,Bug report,68,260,TRUE,5
+CL-300283,2024-12-18,12:54,Priya Rodriguez,Billing,Payment failed,62,236,TRUE,5
+CL-300284,2024-01-05,11:43,Priya Rodriguez,Sales,New account,45,197,TRUE,
+CL-300285,2024-03-08,19:40,Linda Clark,Returns,Exchange,31,537,TRUE,
+CL-300286,2024-11-08,14:39,Mary Baker,Technical,Login problem,137,243,TRUE,4
+CL-300287,2024-12-06,09:04,Emily Ramirez,Billing,Refund request,135,560,TRUE,
+CL-300288,2024-01-05,08:47,Daniel Roberts,Sales,Upgrade,140,318,TRUE,
+CL-300289,2024-09-21,19:18,Sarah Khan,Billing,Refund request,4,360,TRUE,3
+CL-300290,2024-02-14,11:21,Susan Thomas,Technical,Setup help,194,496,TRUE,4
+CL-300291,2024-11-13,10:39,Sarah Khan,Billing,Refund request,298,414,TRUE,4
+CL-300292,2024-09-30,13:56,Emily Ramirez,Sales,Upgrade,187,455,TRUE,
+CL-300293,2024-01-15,13:20,Linda Martin,Billing,Refund request,136,220,TRUE,
+CL-300294,2024-12-05,11:12,Joseph Johnson,Billing,Invoice question,11,340,TRUE,4
+CL-300295,2024-05-31,08:54,Eric Lewis,Technical,Login problem,62,598,TRUE,
+CL-300296,2024-03-17,16:50,David Davis,Returns,Exchange,160,261,TRUE,3
+CL-300297,2024-03-25,15:35,Linda Clark,Technical,Outage report,6,371,FALSE,
+CL-300298,2024-02-01,16:01,Aisha Miller,Returns,Damaged item,73,296,TRUE,
+CL-300299,2024-09-04,09:50,Sofia Harris,Billing,Invoice question,234,513,TRUE,4
+CL-300300,2024-04-18,10:55,Aisha Miller,Technical,Login problem,133,693,TRUE,3
+CL-300301,2024-06-06,10:57,Mary Baker,Returns,Damaged item,67,325,TRUE,3
+CL-300302,2024-09-27,11:43,Susan Thomas,Technical,Bug report,19,454,FALSE,4
+CL-300303,2024-05-02,17:06,Susan Thomas,Billing,Refund request,117,358,FALSE,
+CL-300304,2024-10-30,14:17,Linda Martin,Technical,Login problem,28,575,TRUE,4
+CL-300305,2024-07-28,14:18,David Davis,Technical,Setup help,38,656,FALSE,
+CL-300306,2024-04-12,18:22,Aisha Adams,Technical,Setup help,246,430,TRUE,4
+CL-300307,2024-12-01,19:27,Jessica Smith,Technical,Login problem,17,557,TRUE,3
+CL-300308,2024-04-03,09:33,Joseph Johnson,Sales,New account,46,323,FALSE,3
+CL-300309,2024-01-22,19:44,Robert Campbell,Billing,Refund request,92,209,TRUE,5
+CL-300310,2024-07-25,18:51,Priya Rodriguez,Technical,Outage report,242,531,TRUE,4
+CL-300311,2024-04-20,08:00,Emily Ramirez,Billing,Refund request,1,271,TRUE,
+CL-300312,2024-09-02,14:44,David Davis,Technical,Bug report,133,378,FALSE,
+CL-300313,2024-02-11,17:51,Anthony Rodriguez,Technical,Setup help,153,461,TRUE,4
+CL-300314,2024-04-13,18:01,Priya Rodriguez,Returns,Return label,116,109,TRUE,4
+CL-300315,2024-08-06,14:28,Melissa Morgan,Billing,Refund request,156,97,TRUE,5
+CL-300316,2024-02-04,09:08,Sarah Khan,Returns,Return label,83,229,TRUE,5
+CL-300317,2024-04-14,08:23,Melissa Morgan,Returns,Exchange,46,221,TRUE,3
+CL-300318,2024-12-14,16:22,David Davis,Billing,Refund request,5,105,FALSE,3
+CL-300319,2024-04-18,15:42,Daniel Roberts,Billing,Plan change,19,518,TRUE,
+CL-300320,2024-05-31,17:48,David Davis,Billing,Refund request,177,351,TRUE,4
+CL-300321,2024-12-31,16:52,Robert Campbell,Technical,Setup help,37,567,FALSE,
+CL-300322,2024-01-14,10:29,Eric Lewis,Technical,Setup help,133,696,TRUE,
+CL-300323,2024-07-31,17:32,Karen Campbell,Billing,Payment failed,159,453,TRUE,5
+CL-300324,2024-01-15,08:40,Karen Campbell,Sales,Pricing question,135,272,TRUE,4
+CL-300325,2024-08-08,13:05,Daniel Roberts,Billing,Invoice question,34,160,TRUE,4
+CL-300326,2024-07-12,08:00,Linda Martin,Sales,Upgrade,177,409,FALSE,3
+CL-300327,2024-02-02,08:26,Linda Clark,Billing,Refund request,95,340,TRUE,4
+CL-300328,2024-05-12,16:22,Melissa Morgan,Billing,Payment failed,273,345,TRUE,
+CL-300329,2024-07-05,19:35,Eric Lewis,Billing,Payment failed,77,477,TRUE,5
+CL-300330,2024-01-01,09:15,Jessica Smith,Technical,Setup help,71,510,TRUE,
+CL-300331,2024-05-11,09:52,Nancy Thompson,Technical,Outage report,0,603,FALSE,2
+CL-300332,2024-12-27,10:47,Barbara Chen,Sales,New account,162,653,TRUE,
+CL-300333,2024-02-18,17:18,Linda Clark,Returns,Exchange,109,348,TRUE,2
+CL-300334,2024-08-07,12:40,Nancy Thompson,Technical,Login problem,89,681,TRUE,2
+CL-300335,2024-06-19,12:07,Aisha Adams,Billing,Plan change,51,388,TRUE,5
+CL-300336,2024-03-01,18:08,Jessica Smith,Technical,Login problem,4,575,TRUE,
+CL-300337,2024-04-29,16:14,Eric Lewis,Technical,Setup help,141,625,FALSE,1
+CL-300338,2024-05-02,17:31,Barbara Chen,Technical,Login problem,172,641,TRUE,
+CL-300339,2024-06-09,17:28,Susan Thomas,Technical,Login problem,196,536,FALSE,4
+CL-300340,2024-01-26,08:37,Aisha Miller,Technical,Bug report,101,606,TRUE,
+CL-300341,2024-08-21,10:38,Sofia Harris,Technical,Login problem,27,384,FALSE,3
+CL-300342,2024-01-08,09:59,Robert Campbell,Returns,Return label,110,474,TRUE,4
+CL-300343,2024-07-23,10:40,Barbara Chen,Technical,Bug report,110,527,FALSE,
+CL-300344,2024-08-01,09:55,Barbara Chen,Technical,Setup help,81,279,TRUE,4
+CL-300345,2024-05-09,13:37,Anthony Rodriguez,Returns,Exchange,129,493,FALSE,2
+CL-300346,2024-10-24,17:57,Aisha Miller,Billing,Plan change,146,192,FALSE,
+CL-300347,2024-09-24,19:53,Aisha Miller,Sales,Upgrade,65,402,TRUE,
+CL-300348,2024-02-07,16:39,Linda Martin,Technical,Outage report,73,203,TRUE,5
+CL-300349,2024-09-17,17:32,Daniel Roberts,Technical,Outage report,2,523,FALSE,2
+CL-300350,2024-12-11,14:46,Daniel Roberts,Technical,Login problem,81,270,TRUE,4
+CL-300351,2024-12-27,18:09,Sofia Harris,Billing,Refund request,96,400,TRUE,
+CL-300352,2024-09-01,18:03,Aisha Adams,Billing,Invoice question,15,624,TRUE,
+CL-300353,2024-05-07,19:47,Eric Lewis,Returns,Exchange,148,452,TRUE,
+CL-300354,2024-07-26,14:08,Robert Campbell,Technical,Bug report,33,730,TRUE,5
+CL-300355,2024-01-18,08:07,Priya Green,Returns,Exchange,138,450,TRUE,
+CL-300356,2024-12-12,10:31,Priya Green,Technical,Login problem,149,386,FALSE,2
+CL-300357,2024-03-07,12:02,Eric Lewis,Returns,Damaged item,155,368,TRUE,
+CL-300358,2024-03-05,12:18,Anthony Rodriguez,Billing,Invoice question,46,231,TRUE,4
+CL-300359,2024-12-26,19:40,Melissa Morgan,Sales,Pricing question,108,215,TRUE,3
+CL-300360,2024-09-30,13:12,Aisha Miller,Returns,Damaged item,28,360,TRUE,4
+CL-300361,2024-12-31,10:15,Priya Rodriguez,Technical,Setup help,88,679,FALSE,
+CL-300362,2024-05-29,16:37,Sarah Khan,Returns,Return label,148,167,FALSE,3
+CL-300363,2024-08-04,09:29,Nicholas Sanchez,Billing,Invoice question,92,464,TRUE,
+CL-300364,2024-02-05,18:04,Jessica Smith,Billing,Invoice question,176,595,TRUE,4
+CL-300365,2024-07-13,15:22,Melissa Morgan,Billing,Invoice question,70,321,TRUE,4
+CL-300366,2024-04-18,11:55,Daniel Roberts,Billing,Refund request,5,286,TRUE,4
+CL-300367,2024-02-05,14:29,Joseph Johnson,Sales,Pricing question,23,353,TRUE,
+CL-300368,2024-02-27,09:32,Karen Campbell,Sales,New account,30,60,TRUE,5
+CL-300369,2024-12-16,11:12,Sarah Khan,Sales,New account,134,258,TRUE,
+CL-300370,2024-06-17,15:35,Robert Campbell,Technical,Bug report,76,700,FALSE,2
+CL-300371,2024-09-05,11:37,Mary Baker,Billing,Payment failed,176,186,TRUE,
+CL-300372,2024-03-26,08:17,Barbara Chen,Returns,Exchange,124,178,FALSE,
+CL-300373,2024-02-06,12:31,Sarah Khan,Sales,Upgrade,177,323,TRUE,
+CL-300374,2024-10-02,08:52,Jessica Smith,Returns,Exchange,51,60,TRUE,4
+CL-300375,2024-08-28,15:38,Mary Baker,Billing,Refund request,121,312,TRUE,5
+CL-300376,2024-04-06,10:56,Barbara Chen,Returns,Damaged item,26,368,TRUE,4
+CL-300377,2024-09-25,09:45,Nancy Thompson,Technical,Outage report,234,261,TRUE,3
+CL-300378,2024-10-20,13:22,Anthony Rodriguez,Sales,Upgrade,175,295,TRUE,4
+CL-300379,2024-12-28,12:45,Anthony Rodriguez,Sales,New account,158,110,TRUE,
+CL-300380,2024-11-14,10:11,Sofia Harris,Billing,Invoice question,127,351,TRUE,
+CL-300381,2024-02-13,17:16,Priya Green,Returns,Damaged item,65,295,TRUE,5
+CL-300382,2024-07-07,08:58,Nicholas Sanchez,Technical,Bug report,20,276,FALSE,4
+CL-300383,2024-11-08,10:24,Priya Green,Sales,Pricing question,91,574,TRUE,4
+CL-300384,2024-10-10,16:45,Charles Bell,Technical,Bug report,84,547,TRUE,3
+CL-300385,2024-11-07,13:24,Robert Campbell,Billing,Plan change,158,60,FALSE,
+CL-300386,2024-12-29,13:48,Karen Campbell,Billing,Invoice question,175,204,TRUE,
+CL-300387,2024-02-10,11:57,Robert Campbell,Technical,Bug report,193,732,TRUE,3
+CL-300388,2024-09-16,19:47,Aisha Adams,Billing,Refund request,89,454,FALSE,2
+CL-300389,2024-12-09,15:57,Nancy Thompson,Returns,Exchange,111,158,TRUE,4
+CL-300390,2024-06-18,11:43,Robert Campbell,Technical,Setup help,125,806,TRUE,
+CL-300391,2024-11-21,15:34,Robert Campbell,Billing,Invoice question,141,292,TRUE,
+CL-300392,2024-10-06,16:38,Aisha Adams,Sales,Upgrade,93,186,FALSE,3
+CL-300393,2024-11-22,12:57,Barbara Chen,Technical,Bug report,204,433,TRUE,4
+CL-300394,2024-04-04,17:37,Nancy Thompson,Technical,Login problem,200,374,TRUE,
+CL-300395,2024-06-22,11:02,Emily Ramirez,Billing,Invoice question,291,422,TRUE,5
+CL-300396,2024-02-17,13:24,Robert Campbell,Technical,Login problem,197,546,TRUE,
+CL-300397,2024-06-10,16:21,Aisha Miller,Billing,Refund request,313,442,TRUE,
+CL-300398,2024-03-31,15:48,Susan Thomas,Technical,Setup help,45,677,FALSE,2
+CL-300399,2024-09-28,15:07,David Davis,Technical,Bug report,214,572,TRUE,
+CL-300400,2024-01-28,11:46,Joseph Johnson,Technical,Outage report,198,640,TRUE,5
+CL-300401,2024-07-29,17:58,Linda Clark,Billing,Plan change,166,60,TRUE,5
+CL-300402,2024-12-29,18:42,Anthony Rodriguez,Returns,Exchange,98,550,TRUE,4
+CL-300403,2024-05-22,13:07,Linda Martin,Billing,Payment failed,118,559,TRUE,
+CL-300404,2024-02-09,11:01,Eric Lewis,Billing,Refund request,103,306,TRUE,
+CL-300405,2024-05-02,17:48,Jessica Smith,Sales,Pricing question,14,389,TRUE,4
+CL-300406,2024-04-04,15:26,Daniel Roberts,Technical,Outage report,90,528,TRUE,5
+CL-300407,2024-03-22,11:02,David Davis,Returns,Return label,25,355,TRUE,4
+CL-300408,2024-02-15,10:11,Sarah Khan,Billing,Plan change,87,394,TRUE,4
+CL-300409,2024-08-08,10:56,Karen Campbell,Technical,Setup help,61,425,TRUE,
+CL-300410,2024-09-12,18:22,Mary Baker,Technical,Outage report,77,324,FALSE,2
+CL-300411,2024-07-16,15:41,Daniel Roberts,Technical,Setup help,2,741,TRUE,
+CL-300412,2024-09-20,08:49,Aisha Miller,Billing,Invoice question,6,406,TRUE,4
+CL-300413,2024-09-27,10:44,Joseph Johnson,Technical,Outage report,34,598,TRUE,5
+CL-300414,2024-07-06,14:51,Susan Thomas,Technical,Outage report,151,571,FALSE,
+CL-300415,2024-09-19,10:00,Charles Bell,Billing,Refund request,141,177,TRUE,
+CL-300416,2024-10-19,10:51,Sarah Khan,Billing,Invoice question,35,378,TRUE,5
+CL-300417,2024-07-07,19:47,David Davis,Sales,Upgrade,238,295,TRUE,4
+CL-300418,2024-10-08,17:29,Priya Green,Sales,New account,229,281,TRUE,3
+CL-300419,2024-01-21,12:58,Sofia Harris,Billing,Plan change,26,150,TRUE,
+CL-300420,2024-06-21,18:48,Daniel Roberts,Billing,Invoice question,183,281,TRUE,5
+CL-300421,2024-10-16,12:12,Sofia Harris,Returns,Damaged item,51,436,TRUE,
+CL-300422,2024-08-31,12:59,Charles Bell,Technical,Outage report,304,538,TRUE,2
+CL-300423,2024-11-20,18:19,Karen Campbell,Returns,Damaged item,60,345,TRUE,3
+CL-300424,2024-03-14,18:55,Mary Baker,Technical,Bug report,82,386,TRUE,
+CL-300425,2024-08-10,11:27,Priya Green,Billing,Invoice question,125,285,TRUE,4
+CL-300426,2024-01-13,15:04,Sofia Harris,Billing,Refund request,109,305,TRUE,
+CL-300427,2024-11-29,10:14,Karen Campbell,Billing,Payment failed,185,195,FALSE,3
+CL-300428,2024-06-17,17:06,Linda Martin,Technical,Login problem,62,499,TRUE,5
+CL-300429,2024-02-01,15:45,Aisha Adams,Technical,Login problem,189,405,TRUE,
+CL-300430,2024-12-10,13:49,Emily Ramirez,Technical,Bug report,131,616,TRUE,3
+CL-300431,2024-05-13,11:25,Daniel Roberts,Technical,Outage report,88,764,TRUE,
+CL-300432,2024-08-31,08:58,Eric Lewis,Returns,Damaged item,122,188,TRUE,5
+CL-300433,2024-09-14,14:54,Robert Campbell,Technical,Setup help,54,436,TRUE,5
+CL-300434,2024-08-29,09:29,Jessica Smith,Billing,Payment failed,17,394,TRUE,5
+CL-300435,2024-04-16,17:15,Joseph Johnson,Billing,Refund request,4,317,TRUE,5
+CL-300436,2024-06-03,08:40,Aisha Adams,Technical,Login problem,228,475,FALSE,3
+CL-300437,2024-07-22,13:01,Daniel Roberts,Returns,Exchange,47,297,TRUE,
+CL-300438,2024-08-17,13:21,Karen Campbell,Technical,Setup help,132,623,TRUE,4
+CL-300439,2024-03-31,09:42,Priya Rodriguez,Technical,Login problem,190,522,TRUE,5
+CL-300440,2024-07-06,10:01,Priya Rodriguez,Technical,Outage report,38,825,TRUE,
+CL-300441,2024-07-13,17:44,Sofia Harris,Returns,Damaged item,109,352,TRUE,5
+CL-300442,2024-09-27,16:48,Eric Lewis,Billing,Plan change,102,234,TRUE,
+CL-300443,2024-09-08,14:00,Priya Green,Sales,Upgrade,174,239,TRUE,5
+CL-300444,2024-07-25,08:34,Daniel Roberts,Returns,Damaged item,23,185,FALSE,3
+CL-300445,2024-03-15,09:07,Charles Bell,Billing,Invoice question,24,481,FALSE,
+CL-300446,2024-05-23,19:23,Daniel Roberts,Returns,Return label,38,383,TRUE,4
+CL-300447,2024-03-19,11:42,Karen Campbell,Billing,Payment failed,66,348,TRUE,
+CL-300448,2024-09-26,12:59,Linda Clark,Billing,Invoice question,162,434,TRUE,5
+CL-300449,2024-07-25,18:33,Joseph Johnson,Sales,Pricing question,88,527,TRUE,3
+CL-300450,2024-05-02,15:45,Mary Baker,Technical,Setup help,304,758,TRUE,3
+CL-300451,2024-12-04,18:36,David Davis,Billing,Invoice question,154,367,TRUE,5
+CL-300452,2024-07-17,10:44,Jessica Smith,Sales,New account,83,177,TRUE,
+CL-300453,2024-05-20,11:21,Aisha Miller,Technical,Bug report,86,384,TRUE,4
+CL-300454,2024-03-27,11:48,Joseph Johnson,Technical,Login problem,52,188,TRUE,5
+CL-300455,2024-09-13,19:50,Anthony Rodriguez,Returns,Return label,48,327,TRUE,5
+CL-300456,2024-06-15,15:56,Sofia Harris,Returns,Damaged item,38,294,TRUE,3
+CL-300457,2024-11-14,12:23,Barbara Chen,Sales,Upgrade,186,435,TRUE,3
+CL-300458,2024-07-25,09:34,Karen Campbell,Technical,Setup help,151,649,TRUE,
+CL-300459,2024-11-13,12:38,Joseph Johnson,Sales,Upgrade,126,236,TRUE,
+CL-300460,2024-12-25,14:22,Priya Green,Technical,Login problem,58,631,FALSE,2
+CL-300461,2024-06-05,14:34,Sarah Khan,Sales,Pricing question,56,281,TRUE,4
+CL-300462,2024-11-08,15:11,Anthony Rodriguez,Billing,Refund request,44,185,TRUE,
+CL-300463,2024-02-21,13:49,Sofia Harris,Returns,Damaged item,205,83,TRUE,
+CL-300464,2024-10-27,17:01,Joseph Johnson,Technical,Login problem,63,754,TRUE,4
+CL-300465,2024-08-07,15:58,Nancy Thompson,Billing,Invoice question,38,327,TRUE,5
+CL-300466,2024-04-24,14:50,Karen Campbell,Sales,Upgrade,75,373,TRUE,
+CL-300467,2024-03-17,08:51,Emily Ramirez,Technical,Login problem,6,807,TRUE,
+CL-300468,2024-08-23,14:19,Anthony Rodriguez,Sales,Upgrade,184,60,TRUE,
+CL-300469,2024-11-23,11:48,Priya Rodriguez,Billing,Invoice question,113,556,TRUE,
+CL-300470,2024-10-23,18:36,Susan Thomas,Sales,Pricing question,117,155,TRUE,5
+CL-300471,2024-06-02,18:45,Aisha Adams,Technical,Setup help,30,353,FALSE,3
+CL-300472,2024-07-06,14:34,Aisha Adams,Billing,Invoice question,52,352,TRUE,4
+CL-300473,2024-08-25,18:48,Daniel Roberts,Billing,Invoice question,110,374,FALSE,4
+CL-300474,2024-10-08,10:46,Sofia Harris,Technical,Outage report,12,564,FALSE,3
+CL-300475,2024-08-08,09:16,Sarah Khan,Billing,Payment failed,119,444,TRUE,
+CL-300476,2024-04-14,19:56,Sarah Khan,Billing,Refund request,47,387,TRUE,4
+CL-300477,2024-09-01,08:28,Aisha Miller,Billing,Plan change,4,369,TRUE,
+CL-300478,2024-09-14,10:34,Charles Bell,Technical,Login problem,213,621,TRUE,5
+CL-300479,2024-03-24,16:17,Linda Clark,Returns,Damaged item,127,383,TRUE,
+CL-300480,2024-12-01,17:17,Priya Rodriguez,Returns,Exchange,246,386,TRUE,2
+CL-300481,2024-06-28,10:41,Linda Clark,Sales,Pricing question,63,321,TRUE,5
+CL-300482,2024-04-07,19:27,Anthony Rodriguez,Sales,Pricing question,14,303,FALSE,2
+CL-300483,2024-09-23,16:27,Aisha Miller,Technical,Setup help,93,558,TRUE,4
+CL-300484,2024-02-27,16:00,Robert Campbell,Billing,Payment failed,97,560,TRUE,5
+CL-300485,2024-02-06,10:36,Anthony Rodriguez,Billing,Refund request,15,295,FALSE,
+CL-300486,2024-10-06,18:36,Daniel Roberts,Billing,Plan change,91,456,TRUE,5
+CL-300487,2024-07-23,10:14,Eric Lewis,Billing,Invoice question,290,605,TRUE,
+CL-300488,2024-08-27,08:22,Nancy Thompson,Technical,Setup help,152,733,TRUE,
+CL-300489,2024-09-09,16:08,Sarah Khan,Billing,Invoice question,70,205,FALSE,
+CL-300490,2024-11-08,09:00,Priya Green,Technical,Login problem,105,600,FALSE,2
+CL-300491,2024-06-11,19:04,Jessica Smith,Returns,Damaged item,131,580,TRUE,
+CL-300492,2024-11-21,15:37,Karen Campbell,Billing,Plan change,68,271,TRUE,
+CL-300493,2024-06-02,19:34,Aisha Miller,Returns,Damaged item,105,377,FALSE,3
+CL-300494,2024-08-05,13:19,Melissa Morgan,Technical,Bug report,62,406,FALSE,4
+CL-300495,2024-03-29,15:16,Jessica Smith,Sales,New account,135,348,TRUE,3
+CL-300496,2024-04-04,09:58,Mary Baker,Returns,Return label,129,60,TRUE,3
+CL-300497,2024-10-15,10:40,Nicholas Sanchez,Sales,Upgrade,54,339,TRUE,4
+CL-300498,2024-07-12,11:16,Karen Campbell,Technical,Login problem,151,333,TRUE,3
+CL-300499,2024-02-09,13:05,Sarah Khan,Technical,Bug report,169,795,TRUE,
+CL-300500,2024-07-29,16:33,Mary Baker,Technical,Outage report,36,504,TRUE,
+CL-300501,2024-12-15,15:45,Nicholas Sanchez,Billing,Invoice question,17,320,TRUE,4
+CL-300502,2024-02-06,16:14,Linda Martin,Billing,Refund request,199,215,FALSE,3
+CL-300503,2024-01-06,15:43,Emily Ramirez,Technical,Outage report,165,782,FALSE,2
+CL-300504,2024-09-19,10:01,Susan Thomas,Sales,Pricing question,67,237,TRUE,5
+CL-300505,2024-06-04,08:05,Aisha Miller,Billing,Payment failed,64,421,TRUE,5
+CL-300506,2024-08-20,13:58,Karen Campbell,Billing,Plan change,197,497,FALSE,1
+CL-300507,2024-03-01,13:19,David Davis,Billing,Payment failed,47,241,FALSE,2
+CL-300508,2024-07-30,19:15,Nancy Thompson,Returns,Exchange,50,392,TRUE,3
+CL-300509,2024-11-22,11:52,Karen Campbell,Billing,Invoice question,115,647,TRUE,5
+CL-300510,2024-04-25,15:10,Barbara Chen,Sales,Upgrade,74,461,TRUE,5
+CL-300511,2024-11-30,12:17,Aisha Adams,Technical,Setup help,166,458,TRUE,4
+CL-300512,2024-03-15,09:34,Sarah Khan,Technical,Bug report,146,104,TRUE,4
+CL-300513,2024-06-08,13:06,Daniel Roberts,Sales,Upgrade,155,230,TRUE,
+CL-300514,2024-03-21,10:04,Priya Green,Technical,Bug report,114,681,TRUE,4
+CL-300515,2024-11-26,19:45,Aisha Adams,Technical,Bug report,68,586,TRUE,5
+CL-300516,2024-11-26,13:46,Linda Martin,Billing,Payment failed,112,331,TRUE,5
+CL-300517,2024-09-01,18:37,Charles Bell,Technical,Outage report,143,531,FALSE,
+CL-300518,2024-10-03,14:03,Nicholas Sanchez,Billing,Plan change,21,394,TRUE,
+CL-300519,2024-10-14,11:35,Nancy Thompson,Technical,Outage report,26,531,FALSE,
+CL-300520,2024-04-30,13:16,Susan Thomas,Billing,Payment failed,52,408,TRUE,
+CL-300521,2024-10-09,16:41,Jessica Smith,Returns,Return label,21,150,TRUE,
+CL-300522,2024-09-23,09:41,Linda Martin,Returns,Damaged item,162,247,TRUE,4
+CL-300523,2024-01-27,08:47,Nancy Thompson,Technical,Bug report,201,654,TRUE,
+CL-300524,2024-10-26,15:41,Emily Ramirez,Billing,Payment failed,61,593,TRUE,3
+CL-300525,2024-05-19,15:32,Linda Clark,Technical,Login problem,72,530,TRUE,3
+CL-300526,2024-12-03,19:53,Jessica Smith,Billing,Plan change,82,225,TRUE,3
+CL-300527,2024-02-02,09:18,Nicholas Sanchez,Technical,Login problem,157,664,FALSE,2
+CL-300528,2024-12-01,19:47,Jessica Smith,Billing,Refund request,17,376,TRUE,
+CL-300529,2024-02-09,09:53,Linda Clark,Billing,Plan change,56,536,TRUE,4
+CL-300530,2024-02-23,14:22,Emily Ramirez,Returns,Return label,151,410,FALSE,3
+CL-300531,2024-10-17,10:39,Aisha Miller,Sales,Pricing question,108,563,TRUE,4
+CL-300532,2024-08-02,18:03,Linda Martin,Sales,Pricing question,62,68,TRUE,
+CL-300533,2024-08-15,19:38,Melissa Morgan,Returns,Exchange,263,195,TRUE,5
+CL-300534,2024-05-01,17:56,Charles Bell,Sales,New account,170,156,TRUE,3
+CL-300535,2024-09-29,09:25,Linda Martin,Technical,Bug report,89,533,TRUE,4
+CL-300536,2024-07-09,15:37,Mary Baker,Returns,Return label,102,273,TRUE,
+CL-300537,2024-11-08,09:58,Robert Campbell,Technical,Bug report,132,668,TRUE,4
+CL-300538,2024-03-30,14:34,Priya Green,Sales,New account,136,613,TRUE,
+CL-300539,2024-02-22,13:21,Mary Baker,Technical,Setup help,200,655,TRUE,4
+CL-300540,2024-12-29,10:17,Mary Baker,Technical,Outage report,72,60,FALSE,4
+CL-300541,2024-12-26,08:54,Barbara Chen,Returns,Damaged item,18,181,TRUE,
+CL-300542,2024-02-26,18:11,Sarah Khan,Technical,Bug report,71,304,TRUE,4
+CL-300543,2024-10-01,13:20,Eric Lewis,Technical,Outage report,28,669,TRUE,3
+CL-300544,2024-10-21,14:01,Nancy Thompson,Billing,Invoice question,72,550,FALSE,2
+CL-300545,2024-08-08,14:08,Emily Ramirez,Technical,Outage report,98,746,FALSE,4
+CL-300546,2024-12-21,12:37,Emily Ramirez,Technical,Outage report,68,417,FALSE,
+CL-300547,2024-11-30,17:38,Daniel Roberts,Billing,Invoice question,69,489,TRUE,
+CL-300548,2024-10-22,17:27,Charles Bell,Sales,New account,165,172,TRUE,
+CL-300549,2024-01-09,15:00,Priya Rodriguez,Sales,Upgrade,154,598,TRUE,3
+CL-300550,2024-12-21,18:11,Barbara Chen,Billing,Invoice question,11,408,TRUE,5
+CL-300551,2024-07-28,14:11,Nicholas Sanchez,Returns,Return label,73,178,TRUE,
+CL-300552,2024-06-14,19:42,Melissa Morgan,Billing,Refund request,97,347,TRUE,
+CL-300553,2024-08-05,19:13,Jessica Smith,Technical,Login problem,241,636,TRUE,3
+CL-300554,2024-04-10,12:14,Linda Martin,Technical,Login problem,33,561,FALSE,3
+CL-300555,2024-09-27,18:37,Karen Campbell,Returns,Return label,123,501,TRUE,4
+CL-300556,2024-05-12,15:36,Nancy Thompson,Sales,Upgrade,32,485,TRUE,5
+CL-300557,2024-02-28,17:15,Robert Campbell,Returns,Damaged item,197,597,FALSE,2
+CL-300558,2024-06-19,19:13,Robert Campbell,Billing,Invoice question,72,301,TRUE,2
+CL-300559,2024-08-07,13:39,David Davis,Sales,Pricing question,31,174,TRUE,3
+CL-300560,2024-02-19,15:38,Nancy Thompson,Technical,Bug report,22,551,FALSE,
+CL-300561,2024-07-15,18:02,Aisha Miller,Technical,Login problem,69,582,TRUE,5
+CL-300562,2024-07-06,12:46,Eric Lewis,Billing,Invoice question,143,60,TRUE,3
+CL-300563,2024-12-17,10:41,Barbara Chen,Technical,Login problem,68,412,TRUE,4
+CL-300564,2024-12-02,13:34,Sofia Harris,Technical,Outage report,122,932,FALSE,3
+CL-300565,2024-08-21,10:06,Emily Ramirez,Billing,Plan change,41,241,TRUE,
+CL-300566,2024-05-03,12:40,Daniel Roberts,Technical,Outage report,90,763,FALSE,
+CL-300567,2024-02-15,19:54,Emily Ramirez,Technical,Setup help,76,485,FALSE,2
+CL-300568,2024-05-26,09:20,Eric Lewis,Returns,Damaged item,119,423,TRUE,
+CL-300569,2024-07-27,15:10,Sarah Khan,Billing,Payment failed,76,316,FALSE,3
+CL-300570,2024-08-07,08:57,Linda Martin,Sales,Pricing question,153,419,TRUE,4
+CL-300571,2024-04-26,09:12,Sarah Khan,Sales,Pricing question,71,321,TRUE,4
+CL-300572,2024-01-31,12:03,Linda Clark,Billing,Plan change,60,190,FALSE,
+CL-300573,2024-11-03,11:12,Sofia Harris,Billing,Refund request,123,275,TRUE,
+CL-300574,2024-10-03,19:20,Nancy Thompson,Sales,Upgrade,106,588,TRUE,3
+CL-300575,2024-12-12,13:45,Anthony Rodriguez,Technical,Outage report,147,355,TRUE,
+CL-300576,2024-05-14,14:12,Charles Bell,Billing,Refund request,243,578,TRUE,5
+CL-300577,2024-11-08,12:48,Karen Campbell,Technical,Outage report,123,414,TRUE,
+CL-300578,2024-01-04,09:13,Aisha Adams,Sales,Upgrade,259,348,TRUE,3
+CL-300579,2024-02-15,09:43,Mary Baker,Technical,Setup help,61,365,TRUE,5
+CL-300580,2024-07-14,11:50,Linda Martin,Technical,Outage report,112,729,TRUE,5
+CL-300581,2024-10-29,14:57,Nicholas Sanchez,Sales,Pricing question,113,314,TRUE,
+CL-300582,2024-07-10,18:29,Joseph Johnson,Returns,Damaged item,96,99,TRUE,5
+CL-300583,2024-02-04,16:32,Daniel Roberts,Billing,Invoice question,20,216,TRUE,
+CL-300584,2024-11-07,11:15,Daniel Roberts,Billing,Invoice question,137,281,TRUE,5
+CL-300585,2024-06-28,18:11,Sofia Harris,Sales,Upgrade,135,328,TRUE,2
+CL-300586,2024-10-17,18:51,Jessica Smith,Technical,Login problem,113,614,TRUE,5
+CL-300587,2024-05-28,19:20,Linda Clark,Billing,Refund request,58,349,TRUE,
+CL-300588,2024-05-29,09:07,Emily Ramirez,Billing,Plan change,75,292,TRUE,4
+CL-300589,2024-08-07,13:42,Robert Campbell,Billing,Refund request,259,194,TRUE,
+CL-300590,2024-11-25,13:15,Linda Clark,Billing,Invoice question,39,467,TRUE,
+CL-300591,2024-09-27,12:08,Aisha Adams,Returns,Damaged item,111,210,TRUE,
+CL-300592,2024-01-19,16:46,Priya Green,Sales,New account,39,640,TRUE,5
+CL-300593,2024-01-01,09:01,Daniel Roberts,Technical,Login problem,249,477,TRUE,
+CL-300594,2024-12-02,14:40,Barbara Chen,Billing,Invoice question,109,261,TRUE,3
+CL-300595,2024-05-22,10:58,Aisha Miller,Sales,Upgrade,39,60,TRUE,3
+CL-300596,2024-05-23,09:52,Charles Bell,Technical,Outage report,10,547,TRUE,
+CL-300597,2024-12-22,13:33,Jessica Smith,Technical,Login problem,99,569,FALSE,2
+CL-300598,2024-01-07,13:41,David Davis,Sales,Pricing question,108,313,TRUE,3
+CL-300599,2024-04-04,09:06,Nancy Thompson,Sales,Pricing question,102,281,TRUE,4
+CL-300600,2024-08-06,12:37,Priya Green,Technical,Login problem,282,529,FALSE,2
+CL-300601,2024-12-26,18:56,Priya Green,Technical,Outage report,119,549,FALSE,1
+CL-300602,2024-08-18,16:36,Priya Green,Billing,Refund request,30,145,TRUE,
+CL-300603,2024-12-13,10:09,David Davis,Billing,Invoice question,237,208,FALSE,
+CL-300604,2024-11-20,10:29,Robert Campbell,Technical,Setup help,149,599,TRUE,4
+CL-300605,2024-11-20,16:26,Sofia Harris,Sales,New account,26,436,TRUE,4
+CL-300606,2024-08-20,16:26,Linda Clark,Billing,Payment failed,60,364,TRUE,
+CL-300607,2024-11-14,11:50,David Davis,Technical,Bug report,11,489,TRUE,
+CL-300608,2024-09-12,15:06,Joseph Johnson,Billing,Refund request,97,395,FALSE,4
+CL-300609,2024-02-21,14:33,Jessica Smith,Technical,Login problem,35,737,FALSE,4
+CL-300610,2024-05-15,12:36,Susan Thomas,Billing,Invoice question,52,297,TRUE,4
+CL-300611,2024-05-30,15:21,Robert Campbell,Billing,Invoice question,105,358,TRUE,4
+CL-300612,2024-08-25,12:30,Priya Green,Sales,Upgrade,0,206,TRUE,5
+CL-300613,2024-07-31,18:07,Charles Bell,Technical,Login problem,27,478,TRUE,4
+CL-300614,2024-11-07,10:37,Aisha Miller,Billing,Payment failed,167,443,TRUE,5
+CL-300615,2024-10-24,18:15,Karen Campbell,Technical,Login problem,177,663,FALSE,
+CL-300616,2024-08-18,14:41,Emily Ramirez,Billing,Invoice question,11,529,TRUE,5
+CL-300617,2024-06-29,11:33,Aisha Miller,Returns,Return label,125,327,TRUE,5
+CL-300618,2024-09-26,16:53,Sofia Harris,Billing,Payment failed,150,533,TRUE,2
+CL-300619,2024-02-08,09:22,Priya Rodriguez,Technical,Outage report,112,370,TRUE,
+CL-300620,2024-11-15,11:19,Aisha Miller,Returns,Return label,127,153,TRUE,4
+CL-300621,2024-12-06,10:30,Daniel Roberts,Billing,Payment failed,42,230,TRUE,5
+CL-300622,2024-11-15,17:56,Joseph Johnson,Billing,Refund request,223,398,TRUE,
+CL-300623,2024-05-15,16:11,Nicholas Sanchez,Sales,Pricing question,73,613,TRUE,5
+CL-300624,2024-05-20,16:21,Eric Lewis,Technical,Bug report,63,525,TRUE,4
+CL-300625,2024-06-16,17:18,Jessica Smith,Billing,Refund request,67,473,TRUE,4
+CL-300626,2024-01-27,09:28,Nicholas Sanchez,Technical,Outage report,149,393,TRUE,4
+CL-300627,2024-01-02,13:04,Priya Rodriguez,Technical,Setup help,116,504,TRUE,4
+CL-300628,2024-11-09,14:54,Nicholas Sanchez,Technical,Outage report,42,441,FALSE,3
+CL-300629,2024-08-12,18:01,Anthony Rodriguez,Billing,Payment failed,11,280,TRUE,
+CL-300630,2024-05-22,18:27,Linda Martin,Technical,Bug report,231,535,TRUE,
+CL-300631,2024-04-24,14:20,Barbara Chen,Billing,Refund request,83,60,TRUE,
+CL-300632,2024-10-29,16:57,Nicholas Sanchez,Returns,Exchange,90,258,FALSE,1
+CL-300633,2024-01-10,19:37,Nancy Thompson,Returns,Damaged item,185,376,TRUE,5
+CL-300634,2024-03-15,15:50,Mary Baker,Technical,Outage report,56,639,TRUE,
+CL-300635,2024-12-31,16:15,Robert Campbell,Technical,Setup help,110,339,TRUE,4
+CL-300636,2024-02-15,10:30,Linda Martin,Returns,Exchange,136,201,TRUE,
+CL-300637,2024-01-15,08:21,Eric Lewis,Technical,Bug report,81,620,FALSE,2
+CL-300638,2024-12-27,09:25,Linda Martin,Sales,Pricing question,104,461,TRUE,5
+CL-300639,2024-11-23,16:38,Melissa Morgan,Technical,Bug report,50,605,TRUE,4
+CL-300640,2024-09-15,09:12,Sofia Harris,Technical,Bug report,226,615,TRUE,
+CL-300641,2024-01-04,15:59,Daniel Roberts,Returns,Return label,61,417,TRUE,
+CL-300642,2024-07-06,13:49,Aisha Adams,Returns,Exchange,11,174,TRUE,4
+CL-300643,2024-03-01,16:37,Priya Green,Technical,Bug report,262,808,TRUE,3
+CL-300644,2024-02-24,09:35,Joseph Johnson,Technical,Setup help,99,497,TRUE,
+CL-300645,2024-09-14,10:46,Eric Lewis,Technical,Setup help,26,701,TRUE,4
+CL-300646,2024-08-07,09:15,Jessica Smith,Technical,Login problem,129,892,TRUE,
+CL-300647,2024-05-16,12:17,Aisha Adams,Technical,Setup help,109,392,TRUE,5
+CL-300648,2024-10-29,10:24,Nicholas Sanchez,Sales,Pricing question,79,366,TRUE,
+CL-300649,2024-07-18,19:10,Nicholas Sanchez,Returns,Damaged item,217,328,TRUE,5
+CL-300650,2024-11-28,12:18,Priya Green,Billing,Payment failed,101,60,TRUE,
+CL-300651,2024-02-19,11:56,Linda Martin,Technical,Outage report,274,612,FALSE,2
+CL-300652,2024-11-13,10:38,Mary Baker,Billing,Invoice question,78,604,TRUE,
+CL-300653,2024-11-06,10:01,Barbara Chen,Technical,Outage report,21,495,TRUE,4
+CL-300654,2024-03-09,14:42,Karen Campbell,Technical,Login problem,45,539,TRUE,5
+CL-300655,2024-04-23,10:51,Charles Bell,Billing,Refund request,257,432,FALSE,
+CL-300656,2024-07-27,15:55,Jessica Smith,Returns,Damaged item,72,312,TRUE,5
+CL-300657,2024-06-16,14:10,Aisha Miller,Technical,Outage report,87,562,FALSE,2
+CL-300658,2024-06-11,11:24,Melissa Morgan,Billing,Invoice question,87,105,TRUE,4
+CL-300659,2024-09-19,18:24,Nancy Thompson,Billing,Invoice question,67,247,TRUE,5
+CL-300660,2024-01-10,11:43,Robert Campbell,Billing,Refund request,57,80,TRUE,3
+CL-300661,2024-04-10,13:13,Nicholas Sanchez,Sales,Upgrade,104,101,TRUE,5
+CL-300662,2024-09-29,10:19,Linda Clark,Returns,Damaged item,117,442,TRUE,
+CL-300663,2024-06-28,16:55,Aisha Miller,Billing,Payment failed,18,96,TRUE,5
+CL-300664,2024-01-30,08:48,Emily Ramirez,Returns,Exchange,132,246,TRUE,
+CL-300665,2024-09-03,17:21,Eric Lewis,Technical,Bug report,175,718,TRUE,5
+CL-300666,2024-04-18,14:40,Linda Clark,Technical,Bug report,76,701,FALSE,3
+CL-300667,2024-02-02,16:50,Barbara Chen,Billing,Refund request,100,338,TRUE,4
+CL-300668,2024-12-27,15:53,Nicholas Sanchez,Sales,Upgrade,116,485,TRUE,4
+CL-300669,2024-06-12,09:58,Susan Thomas,Technical,Bug report,130,665,TRUE,3
+CL-300670,2024-09-06,09:42,Jessica Smith,Returns,Exchange,11,420,TRUE,5
+CL-300671,2024-04-12,12:20,Melissa Morgan,Billing,Plan change,47,399,TRUE,4
+CL-300672,2024-12-06,19:54,Eric Lewis,Billing,Refund request,18,268,TRUE,2
+CL-300673,2024-08-18,14:07,Aisha Miller,Sales,New account,128,484,FALSE,3
+CL-300674,2024-10-17,09:32,Karen Campbell,Sales,New account,12,504,TRUE,
+CL-300675,2024-02-23,17:39,Emily Ramirez,Technical,Bug report,28,575,TRUE,
+CL-300676,2024-11-10,14:54,Robert Campbell,Returns,Return label,102,211,TRUE,
+CL-300677,2024-04-30,17:18,Susan Thomas,Returns,Return label,72,138,TRUE,5
+CL-300678,2024-01-31,11:32,Priya Green,Technical,Outage report,68,885,TRUE,5
+CL-300679,2024-03-02,15:46,Daniel Roberts,Technical,Setup help,71,539,TRUE,
+CL-300680,2024-10-07,16:30,Mary Baker,Billing,Refund request,33,418,TRUE,5
+CL-300681,2024-05-22,10:05,Sofia Harris,Returns,Exchange,101,471,FALSE,2
+CL-300682,2024-10-01,19:09,Anthony Rodriguez,Billing,Plan change,77,330,TRUE,
+CL-300683,2024-10-22,17:21,Emily Ramirez,Sales,Upgrade,63,275,FALSE,2
+CL-300684,2024-03-29,10:43,Linda Martin,Technical,Outage report,110,189,TRUE,
+CL-300685,2024-09-25,16:36,Nancy Thompson,Returns,Exchange,142,245,TRUE,2
+CL-300686,2024-11-11,12:24,Aisha Miller,Sales,Upgrade,12,124,TRUE,5
+CL-300687,2024-12-22,08:11,Jessica Smith,Returns,Exchange,140,241,TRUE,5
+CL-300688,2024-12-17,19:00,Mary Baker,Billing,Plan change,100,435,TRUE,4
+CL-300689,2024-12-04,16:21,Nancy Thompson,Technical,Login problem,67,463,TRUE,5
+CL-300690,2024-12-29,19:26,Barbara Chen,Billing,Invoice question,67,141,FALSE,3
+CL-300691,2024-04-12,11:49,Linda Clark,Returns,Return label,32,279,TRUE,5
+CL-300692,2024-06-09,13:43,Priya Rodriguez,Returns,Return label,33,484,TRUE,5
+CL-300693,2024-10-01,09:22,Sofia Harris,Returns,Exchange,293,614,TRUE,
+CL-300694,2024-07-07,19:06,Melissa Morgan,Billing,Payment failed,208,347,TRUE,5
+CL-300695,2024-03-27,09:21,Daniel Roberts,Billing,Refund request,99,366,TRUE,5
+CL-300696,2024-05-08,14:13,Barbara Chen,Technical,Login problem,248,463,TRUE,3
+CL-300697,2024-04-03,12:19,Barbara Chen,Technical,Outage report,305,343,TRUE,2
+CL-300698,2024-01-04,11:55,Sarah Khan,Technical,Bug report,35,512,TRUE,5
+CL-300699,2024-05-03,08:38,Robert Campbell,Technical,Login problem,111,587,FALSE,2
+CL-300700,2024-01-29,13:13,Aisha Adams,Returns,Exchange,52,178,TRUE,
+CL-300701,2024-10-09,11:45,Mary Baker,Sales,Pricing question,153,206,TRUE,3
+CL-300702,2024-11-25,09:44,Susan Thomas,Technical,Outage report,69,590,TRUE,
+CL-300703,2024-11-22,16:54,Daniel Roberts,Billing,Plan change,122,368,TRUE,
+CL-300704,2024-06-07,08:48,Jessica Smith,Technical,Setup help,182,773,TRUE,4
+CL-300705,2024-05-06,11:32,Aisha Adams,Returns,Return label,35,409,TRUE,
+CL-300706,2024-11-27,15:29,Charles Bell,Billing,Refund request,17,165,TRUE,5
+CL-300707,2024-08-15,09:17,Aisha Adams,Technical,Setup help,89,535,TRUE,4
+CL-300708,2024-08-11,19:39,Anthony Rodriguez,Billing,Refund request,193,60,TRUE,3
+CL-300709,2024-05-26,11:55,Susan Thomas,Billing,Plan change,117,257,TRUE,4
+CL-300710,2024-11-04,17:06,Nicholas Sanchez,Billing,Refund request,5,246,TRUE,5
+CL-300711,2024-11-27,08:30,Aisha Adams,Returns,Damaged item,16,492,TRUE,4
+CL-300712,2024-06-10,18:39,Linda Clark,Billing,Plan change,80,213,TRUE,4
+CL-300713,2024-04-17,10:50,Nicholas Sanchez,Returns,Damaged item,136,189,TRUE,
+CL-300714,2024-03-09,14:07,Jessica Smith,Technical,Login problem,80,584,TRUE,
+CL-300715,2024-02-14,16:29,Priya Rodriguez,Technical,Outage report,110,613,TRUE,5
+CL-300716,2024-04-10,18:26,Nancy Thompson,Billing,Invoice question,79,542,TRUE,5
+CL-300717,2024-12-28,16:46,David Davis,Returns,Exchange,106,276,TRUE,
+CL-300718,2024-04-11,18:06,Nancy Thompson,Billing,Invoice question,129,307,TRUE,5
+CL-300719,2024-08-12,12:45,Anthony Rodriguez,Billing,Payment failed,58,413,TRUE,5
+CL-300720,2024-12-09,13:19,Barbara Chen,Returns,Return label,162,482,TRUE,
+CL-300721,2024-04-12,09:49,Melissa Morgan,Technical,Login problem,206,395,FALSE,4
+CL-300722,2024-06-11,12:54,Daniel Roberts,Sales,Pricing question,10,316,TRUE,4
+CL-300723,2024-12-22,15:18,Emily Ramirez,Returns,Exchange,137,218,TRUE,4
+CL-300724,2024-05-30,16:54,Aisha Miller,Technical,Bug report,97,383,TRUE,
+CL-300725,2024-05-26,14:14,David Davis,Billing,Refund request,106,565,TRUE,
+CL-300726,2024-02-20,17:57,Anthony Rodriguez,Returns,Return label,19,393,TRUE,5
+CL-300727,2024-06-07,12:19,Priya Rodriguez,Technical,Login problem,90,501,FALSE,
+CL-300728,2024-11-04,12:21,Eric Lewis,Returns,Return label,101,82,TRUE,4
+CL-300729,2024-02-05,13:52,David Davis,Billing,Refund request,197,510,TRUE,3
+CL-300730,2024-04-14,08:45,Nancy Thompson,Returns,Return label,30,155,TRUE,3
+CL-300731,2024-11-06,16:08,Barbara Chen,Technical,Setup help,162,457,FALSE,1
+CL-300732,2024-05-07,16:40,Linda Martin,Billing,Payment failed,270,104,FALSE,
+CL-300733,2024-09-23,08:05,Nicholas Sanchez,Sales,Pricing question,49,366,FALSE,
+CL-300734,2024-03-20,14:52,Daniel Roberts,Technical,Bug report,134,257,TRUE,4
+CL-300735,2024-02-07,13:02,Priya Green,Billing,Refund request,79,205,TRUE,5
+CL-300736,2024-12-23,14:00,Charles Bell,Technical,Login problem,64,203,TRUE,5
+CL-300737,2024-12-21,11:22,Charles Bell,Sales,Upgrade,228,462,TRUE,4
+CL-300738,2024-04-26,12:16,Priya Rodriguez,Billing,Invoice question,85,562,TRUE,3
+CL-300739,2024-02-10,18:38,Mary Baker,Billing,Invoice question,79,219,TRUE,4
+CL-300740,2024-11-11,18:16,Robert Campbell,Billing,Invoice question,12,379,TRUE,4
+CL-300741,2024-09-21,16:33,David Davis,Billing,Payment failed,31,510,TRUE,5
+CL-300742,2024-12-17,18:11,Priya Rodriguez,Billing,Invoice question,3,371,TRUE,
+CL-300743,2024-10-26,10:35,Melissa Morgan,Sales,New account,128,297,FALSE,3
+CL-300744,2024-03-30,13:32,Daniel Roberts,Sales,Upgrade,62,489,TRUE,4
+CL-300745,2024-12-11,11:13,Anthony Rodriguez,Sales,New account,121,136,TRUE,5
+CL-300746,2024-07-31,11:17,Linda Clark,Technical,Outage report,102,578,FALSE,
+CL-300747,2024-07-09,16:31,Daniel Roberts,Sales,New account,121,60,TRUE,2
+CL-300748,2024-01-19,17:09,Eric Lewis,Returns,Return label,3,162,TRUE,4
+CL-300749,2024-12-04,12:24,Linda Martin,Technical,Bug report,11,811,TRUE,4
+CL-300750,2024-12-26,12:42,David Davis,Sales,Pricing question,192,255,TRUE,
+CL-300751,2024-06-29,12:58,Nancy Thompson,Billing,Refund request,159,157,TRUE,
+CL-300752,2024-01-28,17:17,Sofia Harris,Billing,Refund request,12,129,TRUE,3
+CL-300753,2024-09-21,14:48,Mary Baker,Technical,Login problem,156,350,TRUE,5
+CL-300754,2024-10-27,10:55,Melissa Morgan,Technical,Login problem,176,612,TRUE,3
+CL-300755,2024-11-30,09:14,Linda Clark,Billing,Plan change,91,413,TRUE,5
+CL-300756,2024-11-15,14:31,Emily Ramirez,Billing,Payment failed,126,153,TRUE,
+CL-300757,2024-11-10,12:24,Barbara Chen,Technical,Login problem,76,557,FALSE,1
+CL-300758,2024-04-24,19:13,Karen Campbell,Billing,Invoice question,93,414,TRUE,4
+CL-300759,2024-12-26,08:35,Emily Ramirez,Returns,Return label,109,405,TRUE,5
+CL-300760,2024-01-01,16:56,Linda Martin,Technical,Bug report,193,629,FALSE,3
+CL-300761,2024-12-26,08:48,Priya Rodriguez,Billing,Plan change,52,191,TRUE,
+CL-300762,2024-07-21,14:58,Linda Martin,Technical,Outage report,7,558,TRUE,
+CL-300763,2024-08-07,13:30,Emily Ramirez,Sales,Upgrade,42,312,TRUE,
+CL-300764,2024-10-13,10:48,Melissa Morgan,Returns,Damaged item,140,328,TRUE,
+CL-300765,2024-01-20,08:49,Mary Baker,Billing,Refund request,197,468,TRUE,3
+CL-300766,2024-04-09,19:21,Sarah Khan,Billing,Payment failed,234,60,FALSE,2
+CL-300767,2024-06-14,13:20,David Davis,Sales,Pricing question,118,289,TRUE,5
+CL-300768,2024-03-09,08:29,Melissa Morgan,Sales,Upgrade,168,623,TRUE,
+CL-300769,2024-02-25,17:24,Priya Rodriguez,Billing,Plan change,58,514,TRUE,
+CL-300770,2024-10-27,19:11,Charles Bell,Technical,Bug report,111,625,TRUE,5
+CL-300771,2024-05-22,14:31,Emily Ramirez,Returns,Return label,127,149,TRUE,4
+CL-300772,2024-12-20,14:29,Melissa Morgan,Billing,Invoice question,78,422,TRUE,5
+CL-300773,2024-07-30,10:21,Nicholas Sanchez,Billing,Invoice question,51,409,TRUE,
+CL-300774,2024-11-10,10:45,Karen Campbell,Sales,Pricing question,99,600,TRUE,4
+CL-300775,2024-05-05,16:59,Emily Ramirez,Technical,Setup help,111,556,FALSE,3
+CL-300776,2024-03-14,11:25,Linda Clark,Billing,Invoice question,54,514,TRUE,3
+CL-300777,2024-02-03,16:24,Aisha Adams,Technical,Outage report,125,558,TRUE,
+CL-300778,2024-11-05,17:39,Sarah Khan,Billing,Invoice question,9,197,TRUE,
+CL-300779,2024-09-18,15:01,Melissa Morgan,Returns,Damaged item,126,154,FALSE,2
+CL-300780,2024-05-24,09:22,Karen Campbell,Technical,Bug report,66,392,TRUE,4
+CL-300781,2024-05-04,08:54,Jessica Smith,Technical,Bug report,280,293,TRUE,2
+CL-300782,2024-06-08,12:12,Sofia Harris,Technical,Login problem,81,583,TRUE,
+CL-300783,2024-03-11,13:08,Barbara Chen,Technical,Login problem,188,620,TRUE,4
+CL-300784,2024-11-25,13:33,Karen Campbell,Billing,Plan change,93,307,FALSE,2
+CL-300785,2024-03-19,18:54,Barbara Chen,Technical,Outage report,114,792,TRUE,
+CL-300786,2024-08-18,10:22,Daniel Roberts,Billing,Invoice question,105,500,TRUE,4
+CL-300787,2024-12-04,09:33,Joseph Johnson,Technical,Setup help,173,728,FALSE,3
+CL-300788,2024-02-20,13:33,Charles Bell,Technical,Outage report,146,561,TRUE,3
+CL-300789,2024-04-10,15:39,David Davis,Technical,Setup help,101,612,TRUE,3
+CL-300790,2024-11-02,14:25,David Davis,Billing,Invoice question,145,565,TRUE,
+CL-300791,2024-08-24,14:13,David Davis,Sales,Upgrade,74,152,TRUE,4
+CL-300792,2024-02-19,13:31,Priya Green,Sales,New account,100,165,FALSE,1
+CL-300793,2024-04-22,09:20,Linda Clark,Technical,Bug report,7,286,TRUE,5
+CL-300794,2024-02-27,10:22,Linda Clark,Billing,Refund request,136,70,TRUE,
+CL-300795,2024-07-31,19:42,Melissa Morgan,Billing,Plan change,94,480,FALSE,4
+CL-300796,2024-07-23,19:06,Linda Clark,Billing,Invoice question,105,138,TRUE,5
+CL-300797,2024-02-22,10:29,Aisha Adams,Billing,Invoice question,167,449,TRUE,1
+CL-300798,2024-02-15,11:28,Linda Martin,Billing,Plan change,32,589,TRUE,
+CL-300799,2024-03-24,12:42,Aisha Miller,Billing,Payment failed,62,341,TRUE,5
+CL-300800,2024-10-09,14:17,Linda Clark,Sales,Pricing question,170,60,TRUE,3
+CL-300801,2024-06-28,12:39,Robert Campbell,Returns,Exchange,255,106,TRUE,3
+CL-300802,2024-11-27,16:52,Emily Ramirez,Sales,New account,10,251,TRUE,
+CL-300803,2024-02-29,09:16,Eric Lewis,Technical,Setup help,42,647,FALSE,
+CL-300804,2024-04-24,14:25,Anthony Rodriguez,Returns,Return label,154,529,TRUE,5
+CL-300805,2024-06-03,08:43,Joseph Johnson,Billing,Payment failed,162,274,TRUE,
+CL-300806,2024-01-11,17:06,Sofia Harris,Sales,Pricing question,89,146,TRUE,4
+CL-300807,2024-01-15,11:50,Robert Campbell,Billing,Payment failed,183,280,TRUE,
+CL-300808,2024-03-08,17:13,Robert Campbell,Technical,Login problem,182,683,TRUE,
+CL-300809,2024-01-20,08:08,Sarah Khan,Technical,Setup help,102,428,FALSE,3
+CL-300810,2024-11-12,12:29,Sofia Harris,Billing,Refund request,170,319,FALSE,4
+CL-300811,2024-02-13,14:10,Linda Clark,Billing,Plan change,3,408,TRUE,
+CL-300812,2024-11-18,19:01,Robert Campbell,Sales,Upgrade,77,204,TRUE,
+CL-300813,2024-02-13,08:31,Aisha Miller,Sales,Pricing question,50,563,TRUE,
+CL-300814,2024-12-16,11:55,Emily Ramirez,Returns,Exchange,81,129,TRUE,4
+CL-300815,2024-07-20,14:10,Sofia Harris,Billing,Invoice question,30,115,TRUE,3
+CL-300816,2024-10-05,10:33,Aisha Miller,Returns,Damaged item,64,441,TRUE,
+CL-300817,2024-10-25,12:21,Daniel Roberts,Returns,Exchange,8,411,FALSE,2
+CL-300818,2024-02-10,08:23,Priya Green,Sales,Pricing question,116,439,TRUE,
+CL-300819,2024-09-26,10:55,Daniel Roberts,Returns,Damaged item,64,441,TRUE,
+CL-300820,2024-08-16,11:39,Susan Thomas,Technical,Login problem,130,427,FALSE,1
+CL-300821,2024-05-23,10:20,Robert Campbell,Technical,Login problem,115,454,TRUE,
+CL-300822,2024-02-15,13:52,Joseph Johnson,Sales,New account,19,753,FALSE,3
+CL-300823,2024-09-19,17:52,Daniel Roberts,Technical,Setup help,217,478,TRUE,
+CL-300824,2024-06-28,12:28,Charles Bell,Sales,Upgrade,17,116,TRUE,
+CL-300825,2024-01-13,18:32,Linda Martin,Billing,Plan change,207,146,TRUE,5
+CL-300826,2024-08-13,16:13,Charles Bell,Returns,Exchange,11,526,TRUE,
+CL-300827,2024-11-11,11:12,Emily Ramirez,Billing,Refund request,40,431,TRUE,5
+CL-300828,2024-02-27,19:19,Barbara Chen,Technical,Bug report,59,598,FALSE,
+CL-300829,2024-07-01,12:34,Sofia Harris,Technical,Bug report,155,773,TRUE,
+CL-300830,2024-08-16,15:46,Priya Rodriguez,Technical,Bug report,269,287,TRUE,
+CL-300831,2024-01-13,18:38,Mary Baker,Technical,Setup help,21,343,FALSE,
+CL-300832,2024-02-19,17:30,Sofia Harris,Technical,Setup help,131,460,FALSE,3
+CL-300833,2024-09-09,13:44,Linda Clark,Technical,Outage report,277,671,TRUE,
+CL-300834,2024-05-07,16:17,Barbara Chen,Billing,Invoice question,87,251,TRUE,4
+CL-300835,2024-04-17,18:51,Daniel Roberts,Sales,New account,156,340,TRUE,5
+CL-300836,2024-01-26,09:38,Nancy Thompson,Technical,Outage report,125,559,TRUE,3
+CL-300837,2024-07-02,14:13,Mary Baker,Sales,New account,16,373,TRUE,4
+CL-300838,2024-11-27,18:57,Sarah Khan,Billing,Invoice question,50,563,FALSE,
+CL-300839,2024-05-14,09:29,Daniel Roberts,Returns,Exchange,135,247,TRUE,5
+CL-300840,2024-12-01,17:47,Sofia Harris,Billing,Payment failed,41,595,TRUE,4
+CL-300841,2024-10-24,13:35,Sarah Khan,Billing,Invoice question,40,136,TRUE,3
+CL-300842,2024-02-01,16:26,Linda Martin,Billing,Refund request,162,307,FALSE,
+CL-300843,2024-03-12,13:29,Emily Ramirez,Technical,Setup help,110,752,TRUE,
+CL-300844,2024-10-25,12:06,David Davis,Returns,Damaged item,95,60,TRUE,
+CL-300845,2024-08-08,15:54,Eric Lewis,Returns,Exchange,213,60,TRUE,5
+CL-300846,2024-01-01,17:25,Sarah Khan,Billing,Refund request,154,167,TRUE,
+CL-300847,2024-07-09,13:40,Mary Baker,Billing,Invoice question,8,173,TRUE,4
+CL-300848,2024-04-03,08:18,Linda Clark,Billing,Refund request,73,188,TRUE,
+CL-300849,2024-09-14,16:23,Charles Bell,Sales,Pricing question,56,228,TRUE,3
+CL-300850,2024-08-24,16:26,Charles Bell,Technical,Outage report,3,768,FALSE,
+CL-300851,2024-02-28,15:13,Priya Green,Technical,Login problem,75,438,TRUE,5
+CL-300852,2024-04-14,09:48,Mary Baker,Technical,Bug report,129,613,TRUE,
+CL-300853,2024-05-09,09:02,Nicholas Sanchez,Billing,Plan change,16,98,TRUE,
+CL-300854,2024-02-10,16:24,Eric Lewis,Sales,Pricing question,109,189,TRUE,5
+CL-300855,2024-12-24,16:51,Linda Martin,Technical,Setup help,36,460,TRUE,
+CL-300856,2024-08-10,15:00,Jessica Smith,Technical,Setup help,114,504,TRUE,
+CL-300857,2024-09-05,17:07,Eric Lewis,Sales,New account,145,254,TRUE,4
+CL-300858,2024-08-19,14:23,Anthony Rodriguez,Sales,Upgrade,169,387,TRUE,
+CL-300859,2024-12-12,16:16,Eric Lewis,Billing,Payment failed,60,141,TRUE,5
+CL-300860,2024-11-20,14:20,Nicholas Sanchez,Technical,Bug report,45,426,FALSE,
+CL-300861,2024-07-04,18:30,Barbara Chen,Billing,Invoice question,50,384,TRUE,5
+CL-300862,2024-08-09,15:27,Linda Clark,Technical,Login problem,55,614,TRUE,5
+CL-300863,2024-08-22,08:27,Eric Lewis,Billing,Refund request,109,336,TRUE,4
+CL-300864,2024-02-29,11:01,Sofia Harris,Technical,Bug report,129,304,TRUE,4
+CL-300865,2024-07-24,17:24,Melissa Morgan,Billing,Plan change,84,434,TRUE,
+CL-300866,2024-11-22,17:36,Eric Lewis,Technical,Login problem,276,100,TRUE,
+CL-300867,2024-04-05,19:54,Nicholas Sanchez,Returns,Return label,153,537,TRUE,
+CL-300868,2024-07-04,10:21,Sofia Harris,Returns,Damaged item,149,420,TRUE,5
+CL-300869,2024-05-09,09:02,Barbara Chen,Technical,Outage report,41,784,TRUE,4
+CL-300870,2024-04-04,19:37,Mary Baker,Sales,Upgrade,176,60,TRUE,3
+CL-300871,2024-06-07,14:06,Jessica Smith,Billing,Invoice question,65,242,TRUE,4
+CL-300872,2024-11-15,14:47,Eric Lewis,Billing,Payment failed,93,121,FALSE,
+CL-300873,2024-08-31,16:01,Priya Rodriguez,Billing,Payment failed,29,105,TRUE,3
+CL-300874,2024-05-03,16:58,Karen Campbell,Billing,Invoice question,148,383,TRUE,3
+CL-300875,2024-12-15,11:33,David Davis,Sales,Upgrade,113,296,TRUE,3
+CL-300876,2024-12-30,09:59,Aisha Adams,Billing,Plan change,8,405,FALSE,
+CL-300877,2024-04-11,08:56,Linda Martin,Billing,Plan change,200,346,TRUE,
+CL-300878,2024-01-20,19:58,Aisha Adams,Billing,Invoice question,1,364,FALSE,
+CL-300879,2024-10-02,11:20,Joseph Johnson,Billing,Refund request,77,532,TRUE,3
+CL-300880,2024-05-04,09:16,Priya Green,Technical,Setup help,58,112,TRUE,4
+CL-300881,2024-08-22,16:34,Melissa Morgan,Technical,Login problem,195,561,FALSE,
+CL-300882,2024-10-17,15:12,Joseph Johnson,Technical,Bug report,113,689,TRUE,
+CL-300883,2024-03-14,15:42,Daniel Roberts,Billing,Refund request,2,453,FALSE,1
+CL-300884,2024-07-23,15:19,Charles Bell,Returns,Return label,108,237,TRUE,5
+CL-300885,2024-03-26,17:17,Barbara Chen,Technical,Setup help,88,752,TRUE,5
+CL-300886,2024-08-18,17:22,Joseph Johnson,Technical,Setup help,209,514,TRUE,5
+CL-300887,2024-11-26,13:03,Aisha Miller,Returns,Damaged item,79,470,TRUE,3
+CL-300888,2024-05-23,13:51,Anthony Rodriguez,Billing,Plan change,71,405,TRUE,
+CL-300889,2024-04-25,14:34,Jessica Smith,Returns,Exchange,180,492,TRUE,3
+CL-300890,2024-09-14,19:22,Joseph Johnson,Technical,Login problem,51,450,FALSE,
+CL-300891,2024-10-28,18:13,Nicholas Sanchez,Returns,Exchange,46,60,TRUE,4
+CL-300892,2024-08-29,17:58,Aisha Miller,Billing,Payment failed,107,264,TRUE,3
+CL-300893,2024-07-19,17:31,Barbara Chen,Technical,Outage report,72,761,FALSE,
+CL-300894,2024-06-28,09:27,David Davis,Billing,Refund request,84,298,TRUE,4
+CL-300895,2024-10-18,10:14,Sofia Harris,Sales,Pricing question,121,323,TRUE,
+CL-300896,2024-11-16,13:17,Mary Baker,Technical,Bug report,88,489,TRUE,4
+CL-300897,2024-06-14,14:17,Sofia Harris,Technical,Login problem,118,546,TRUE,4
+CL-300898,2024-12-01,15:45,Emily Ramirez,Billing,Plan change,132,196,TRUE,3
+CL-300899,2024-09-13,19:03,Eric Lewis,Returns,Return label,138,299,TRUE,
+CL-300900,2024-12-16,09:02,Joseph Johnson,Technical,Outage report,229,370,FALSE,
+CL-300901,2024-09-03,10:36,Priya Rodriguez,Billing,Refund request,116,222,FALSE,3
+CL-300902,2024-09-06,16:54,Emily Ramirez,Billing,Invoice question,39,415,TRUE,3
+CL-300903,2024-03-12,13:15,Linda Clark,Returns,Return label,99,232,TRUE,3
+CL-300904,2024-09-02,15:05,Robert Campbell,Billing,Payment failed,14,234,TRUE,5
+CL-300905,2024-07-04,13:05,Aisha Miller,Billing,Invoice question,124,262,TRUE,4
+CL-300906,2024-05-15,13:43,Priya Rodriguez,Returns,Exchange,22,292,TRUE,4
+CL-300907,2024-10-20,08:20,Aisha Adams,Returns,Damaged item,104,129,TRUE,
+CL-300908,2024-05-04,09:14,Nicholas Sanchez,Technical,Bug report,162,577,TRUE,4
+CL-300909,2024-01-10,19:19,Mary Baker,Technical,Setup help,44,493,TRUE,4
+CL-300910,2024-05-14,16:42,Melissa Morgan,Technical,Outage report,89,392,TRUE,4
+CL-300911,2024-09-10,16:50,Aisha Miller,Billing,Plan change,154,274,TRUE,4
+CL-300912,2024-02-26,09:38,Robert Campbell,Technical,Outage report,15,711,TRUE,4
+CL-300913,2024-01-11,17:17,Sarah Khan,Sales,Pricing question,177,545,FALSE,
+CL-300914,2024-11-23,10:21,Emily Ramirez,Sales,Pricing question,83,151,FALSE,1
+CL-300915,2024-02-16,12:29,Karen Campbell,Technical,Outage report,50,437,TRUE,
+CL-300916,2024-01-09,08:04,Linda Martin,Billing,Plan change,195,270,FALSE,2
+CL-300917,2024-05-07,13:16,Aisha Adams,Sales,Pricing question,206,227,TRUE,4
+CL-300918,2024-05-26,09:28,Aisha Adams,Sales,Pricing question,102,239,TRUE,4
+CL-300919,2024-03-24,15:46,Eric Lewis,Returns,Exchange,50,475,FALSE,3
+CL-300920,2024-01-03,12:05,Priya Green,Technical,Setup help,71,742,TRUE,5
+CL-300921,2024-01-09,11:01,Nicholas Sanchez,Billing,Refund request,163,342,TRUE,
+CL-300922,2024-06-11,15:11,Sarah Khan,Returns,Exchange,46,362,TRUE,
+CL-300923,2024-07-28,12:49,Nancy Thompson,Billing,Plan change,91,97,TRUE,
+CL-300924,2024-04-22,14:09,Robert Campbell,Returns,Exchange,48,60,FALSE,1
+CL-300925,2024-12-05,15:59,Jessica Smith,Technical,Outage report,51,474,TRUE,4
+CL-300926,2024-09-01,14:06,Nicholas Sanchez,Billing,Refund request,129,365,TRUE,
+CL-300927,2024-11-02,14:38,Melissa Morgan,Technical,Bug report,65,694,FALSE,
+CL-300928,2024-07-31,19:18,Jessica Smith,Technical,Bug report,159,438,TRUE,4
+CL-300929,2024-12-28,11:43,Sarah Khan,Technical,Login problem,74,411,TRUE,3
+CL-300930,2024-09-12,17:55,David Davis,Technical,Login problem,259,649,FALSE,
+CL-300931,2024-10-24,17:28,Sarah Khan,Technical,Login problem,120,286,FALSE,3
+CL-300932,2024-03-10,14:49,Karen Campbell,Technical,Outage report,172,515,TRUE,
+CL-300933,2024-10-18,14:30,Emily Ramirez,Technical,Outage report,32,604,TRUE,5
+CL-300934,2024-10-16,13:19,Robert Campbell,Sales,Pricing question,103,345,TRUE,5
+CL-300935,2024-06-03,17:57,Susan Thomas,Billing,Invoice question,72,60,TRUE,4
+CL-300936,2024-01-30,15:08,Sofia Harris,Billing,Invoice question,204,424,TRUE,5
+CL-300937,2024-04-30,18:02,Karen Campbell,Sales,New account,194,523,TRUE,3
+CL-300938,2024-04-28,19:58,Daniel Roberts,Technical,Setup help,44,481,TRUE,5
+CL-300939,2024-07-02,12:08,Aisha Miller,Technical,Outage report,105,521,TRUE,5
+CL-300940,2024-02-11,09:07,Karen Campbell,Billing,Refund request,242,60,TRUE,4
+CL-300941,2024-12-16,09:14,Nancy Thompson,Technical,Bug report,117,393,TRUE,5
+CL-300942,2024-10-11,16:32,Aisha Adams,Sales,New account,9,175,TRUE,3
+CL-300943,2024-06-28,10:24,Mary Baker,Billing,Refund request,176,254,TRUE,4
+CL-300944,2024-07-22,11:19,Joseph Johnson,Technical,Outage report,22,529,TRUE,3
+CL-300945,2024-03-20,17:54,Priya Green,Technical,Setup help,179,783,FALSE,
+CL-300946,2024-08-11,16:30,Robert Campbell,Sales,New account,41,625,TRUE,5
+CL-300947,2024-03-17,08:21,Mary Baker,Technical,Login problem,79,302,TRUE,5
+CL-300948,2024-12-21,12:24,Susan Thomas,Sales,Upgrade,19,487,TRUE,
+CL-300949,2024-03-26,16:25,Daniel Roberts,Sales,Pricing question,37,206,TRUE,
+CL-300950,2024-10-12,10:08,Priya Green,Returns,Exchange,3,451,TRUE,5
+CL-300951,2024-04-05,16:31,Priya Green,Technical,Setup help,178,311,TRUE,3
+CL-300952,2024-10-27,14:01,Priya Green,Returns,Damaged item,4,492,TRUE,4
+CL-300953,2024-06-06,17:02,Anthony Rodriguez,Technical,Setup help,115,408,TRUE,2
+CL-300954,2024-06-01,15:50,Melissa Morgan,Billing,Plan change,16,120,TRUE,5
+CL-300955,2024-06-03,09:15,Jessica Smith,Sales,Pricing question,16,340,TRUE,4
+CL-300956,2024-10-15,17:23,Aisha Miller,Billing,Invoice question,16,60,TRUE,
+CL-300957,2024-06-23,15:51,Aisha Adams,Technical,Login problem,98,343,FALSE,
+CL-300958,2024-12-15,13:51,Joseph Johnson,Returns,Exchange,17,308,TRUE,5
+CL-300959,2024-09-27,18:16,Nancy Thompson,Technical,Bug report,124,474,TRUE,4
+CL-300960,2024-06-11,11:58,Nancy Thompson,Sales,Pricing question,69,572,FALSE,2
+CL-300961,2024-07-30,18:08,Priya Rodriguez,Returns,Return label,174,387,TRUE,5
+CL-300962,2024-04-10,13:08,Nicholas Sanchez,Returns,Return label,45,203,TRUE,5
+CL-300963,2024-07-19,18:14,Mary Baker,Sales,Upgrade,15,563,TRUE,4
+CL-300964,2024-01-27,12:48,Daniel Roberts,Returns,Return label,234,377,TRUE,5
+CL-300965,2024-12-14,11:52,Susan Thomas,Billing,Refund request,341,606,TRUE,
+CL-300966,2024-08-27,15:25,Charles Bell,Technical,Bug report,54,447,FALSE,4
+CL-300967,2024-05-20,19:54,Priya Rodriguez,Technical,Bug report,72,646,FALSE,3
+CL-300968,2024-10-18,13:39,Nancy Thompson,Billing,Refund request,77,478,TRUE,
+CL-300969,2024-09-10,11:36,Linda Clark,Technical,Setup help,213,768,FALSE,3
+CL-300970,2024-10-15,14:28,Sarah Khan,Billing,Plan change,45,215,TRUE,
+CL-300971,2024-07-04,11:06,Linda Clark,Technical,Setup help,98,606,FALSE,4
+CL-300972,2024-06-14,17:02,Linda Martin,Technical,Outage report,66,594,TRUE,4
+CL-300973,2024-12-07,12:25,David Davis,Returns,Return label,196,327,FALSE,4
+CL-300974,2024-03-18,19:31,Emily Ramirez,Technical,Login problem,166,578,TRUE,4
+CL-300975,2024-10-25,08:55,Karen Campbell,Billing,Refund request,210,208,FALSE,
+CL-300976,2024-03-24,17:53,Mary Baker,Technical,Setup help,73,594,TRUE,5
+CL-300977,2024-06-26,12:47,Robert Campbell,Sales,Pricing question,72,491,FALSE,3
+CL-300978,2024-11-05,14:04,David Davis,Billing,Invoice question,56,335,TRUE,4
+CL-300979,2024-02-18,11:01,Sofia Harris,Billing,Refund request,164,637,TRUE,4
+CL-300980,2024-03-24,09:58,Daniel Roberts,Technical,Login problem,249,639,TRUE,
+CL-300981,2024-04-29,15:39,Mary Baker,Technical,Login problem,145,451,TRUE,4
+CL-300982,2024-02-05,15:33,David Davis,Billing,Refund request,180,169,TRUE,
+CL-300983,2024-05-02,15:50,Linda Martin,Technical,Login problem,140,574,TRUE,3
+CL-300984,2024-11-10,12:34,Nancy Thompson,Returns,Return label,86,301,TRUE,3
+CL-300985,2024-04-04,09:12,Linda Clark,Returns,Damaged item,150,320,TRUE,5
+CL-300986,2024-02-24,18:46,Anthony Rodriguez,Billing,Payment failed,51,579,TRUE,
+CL-300987,2024-06-21,16:12,Aisha Adams,Returns,Exchange,51,475,TRUE,4
+CL-300988,2024-08-26,19:16,Daniel Roberts,Technical,Outage report,44,504,TRUE,5
+CL-300989,2024-07-13,15:19,Karen Campbell,Returns,Exchange,69,137,TRUE,
+CL-300990,2024-06-30,11:08,Linda Clark,Billing,Invoice question,3,380,TRUE,
+CL-300991,2024-08-21,15:24,Jessica Smith,Technical,Setup help,134,240,TRUE,
+CL-300992,2024-04-20,19:18,Robert Campbell,Sales,New account,40,406,TRUE,5
+CL-300993,2024-06-13,17:42,Jessica Smith,Technical,Setup help,135,448,FALSE,
+CL-300994,2024-06-27,17:44,Nicholas Sanchez,Returns,Exchange,210,351,TRUE,
+CL-300995,2024-09-30,11:43,David Davis,Billing,Refund request,94,372,TRUE,5
+CL-300996,2024-04-27,16:00,Mary Baker,Technical,Login problem,79,303,TRUE,
+CL-300997,2024-07-07,10:49,Joseph Johnson,Billing,Payment failed,24,492,TRUE,
+CL-300998,2024-06-08,12:07,Nicholas Sanchez,Technical,Setup help,24,548,TRUE,4
+CL-300999,2024-05-08,08:36,Aisha Adams,Technical,Bug report,180,440,FALSE,2
+CL-301000,2024-04-30,14:47,Anthony Rodriguez,Billing,Refund request,9,309,TRUE,
